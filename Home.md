@@ -1,1 +1,5 @@
-Welcome to the trip-view wiki!
+## - [Getting Started](https://github.com/MetisArom/trip-view/wiki/Getting-Started)
+## - [Model and Engine](https://github.com/MetisArom/trip-view/wiki/Getting-Started)
+## - [APIs and Controller](https://github.com/MetisArom/trip-view/wiki/Getting-Started)
+## - [View UI/UX](https://github.com/MetisArom/trip-view/wiki/Getting-Started)
+## - [Team Roster](https://github.com/MetisArom/trip-view/wiki/Getting-Started)
