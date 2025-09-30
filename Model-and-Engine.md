@@ -20,4 +20,4 @@ Authentication is handled primarily using Google Sign-in which implements the OA
 When a user creates an itinerary and receives a list of destinations from the LLM/backend, the frontend uses the Google Maps SDK to plot each destination as a point on the map to show to the user. In our skeletal product, the backend also returns a polyline containing straight lines between all destinations on the route to be visualized on the map. In the MVP, the backend calls the Google Routes API to get a polyline consisting of the driving route between all points, and will return that polyline instead of straight lines. An alternative for getting driving directions is [OSRM](https://project-osrm.org/docs/v5.24.0/api/#).
 
 ## Database
-The backend uses a postgres database for storing user and trip information. The backend communicates with this database using the [psycopg2](https://pypi.org/project/psycopg2/) package for Python.
+The backend uses a [database](https://www.postgresql.org/) for storing user and trip information. The backend communicates with this database using the [psycopg2](https://pypi.org/project/psycopg2/) package for Python.
