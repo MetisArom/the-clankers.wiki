@@ -14,7 +14,11 @@
 
 ## Remove Friend
 
-## Invite Friend
+## Invite Friend on Trip
+
+## Accept Trip Request
+
+## Reject Trip Request
 
 ## Accept Friend Request
 
