@@ -2,7 +2,7 @@
 
 ## Send Itinerary Form
 
-## Get Itineraries Generated
+## Get Itineraries
 
 ## Send Chat to LLM
 
@@ -14,11 +14,23 @@
 
 ## Remove Friend
 
+## Invite Friend
+
+## Accept Friend Request
+
+## Reject Friend Request
+
 ## Create New Trip
 
 ## Modify Trip Itinerary
 
 ## Start Trip Guidance
+
+## End Trip
+
+## Delete Trip
+
+## Get Trips
 
 ## Upload Photo
 
