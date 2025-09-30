@@ -10,27 +10,19 @@
 
 ## Get Friends List
 
-## Add Friend
+## Add/Remove Friend from Friends List
 
-## Remove Friend
+## Accept/Reject Friend Request
 
-## Invite Friend on Trip
+## Add/Remove Friend on Trip
 
-## Accept Trip Request
+## Accept/Reject Trip Invitation
 
-## Reject Trip Request
-
-## Accept Friend Request
-
-## Reject Friend Request
-
-## Create New Trip
-
-## Delete Trip
+## Create/Delete Trip Object
 
 ## Get Trips
 
-## Upload Photo
+## Upload/Remove Photo
 
 ## Get Map Stream
 
