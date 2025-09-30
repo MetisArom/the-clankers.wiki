@@ -11,3 +11,5 @@ Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project
 > * https://developers.google.com/identity
 * OSRM Routing
 > * https://project-osrm.org/docs/v5.24.0/api/#
+* PostgreSQL
+> * backend database dependencies, https://www.postgresql.org/
