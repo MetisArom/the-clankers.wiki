@@ -11,7 +11,7 @@ LLM API refers to the API for our LLM of choice (likely Gemini). The backend is 
 
 The LLM is also used if the user wants to ask the LLM questions about their trips, in which case the backend formats a prompt with their trip information and question to provide context-informed responses. 
 
-The LLM also performs landmark identification by taking an image given by the user as well as location information from their phones location sensor.
+The LLM also performs landmark identification by taking an image given by the user as well as location information from their phones location sensor. The image and identification of the landmark is saved locally to the user's device.
 
 ## Authentication via Google Credential Manager/Sign-in
 Authentication is handled primarily using Google Sign-in which implements the OAuth protocol. The built-in Android credential manager gives us information about the user and an idToken from their Google account which is then passed to the backend to identify each user. This idToken can then be sent in front-end requests to the backend to associate data with the user in the database.
