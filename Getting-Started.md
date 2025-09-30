@@ -1,4 +1,4 @@
-List of all 3rd-party tools, libraries, SDKs, and/or APIs our project will rely on directly: 
+Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project will rely on directly: 
 
 * Google Maps / Navigation SDK: for interactive maps and trip destination information
 * Google ML Kit: We will use the Text Recognition API, Language Identification API, and Translation API
