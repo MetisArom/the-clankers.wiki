@@ -22,12 +22,6 @@
 
 ## Create New Trip
 
-## Modify Trip Itinerary
-
-## Start Trip Guidance
-
-## End Trip
-
 ## Delete Trip
 
 ## Get Trips
