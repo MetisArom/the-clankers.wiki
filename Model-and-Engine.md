@@ -1,4 +1,5 @@
 # Story Map
+<img width="3739" height="2739" alt="The Clankers - TripView Story Map (1)" src="https://github.com/user-attachments/assets/30a6e183-e993-4dd5-8d9d-38bc59f85284" />
 
 # Engine Architecture
 <img width="696" height="331" alt="The Clankers Engine Architecture drawio" src="https://github.com/user-attachments/assets/cfb3243f-ea17-43bf-9234-eb17ecd1081b" />
