@@ -1,6 +1,6 @@
 Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project we may rely on directly: 
 
-* Google Maps / Navigation SDK: for interactive maps and trip destination information **
+* Google Maps / Navigation SDK: for interactive maps and trip destination information 
 > * https://developers.google.com/maps/documentation
 > * Google Maps Legacy Place API: https://developers.google.com/maps/documentation/places/web-service/overview
 * Google ML Kit: We will use the Text Recognition API, Language Identification API, and Translation API
@@ -9,5 +9,5 @@ Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project
 > * https://ai.google.dev/api
 * Google OAuth Provider: For authentication and user identification via email
 > * https://developers.google.com/identity
-* OSRM Routing**
+* OSRM Routing
 > * https://project-osrm.org/docs/v5.24.0/api/#
