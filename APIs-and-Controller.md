@@ -2,6 +2,12 @@
 
 ## Send Itinerary Form
 
+| Name | Age | City |
+|:-----|:---:|-----:|
+| Alice | 25 | New York |
+| Bob | 30 | London |
+| Charlie | 22 | Paris |
+
 ## Get Itineraries
 
 ## Send Chat to LLM
