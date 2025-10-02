@@ -29,7 +29,7 @@ Request Parameters:
 ## Send Chat to LLM
 This endpoint allows users to communicate with an LLM chatbot to get purely informational context about their current itinerary to make better decisions and learn more.
 
-Endpoint: POST /itineraries
+Endpoint: POST /chat
 
 Request Parameters:
 | Key| Container | Description |
@@ -38,66 +38,30 @@ Request Parameters:
 | user | JSON | The identifier/name for the user sending the chat |
 | messages | JSONArray | The list of messages the user has sent to this LLM to form context |
 | itinerary | JSON | Context from the current user's itinerary |
+| timestamp | JSON | The time the chat was sent |
 
 ## Get Chats
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
+This endpoint serves as the source for a chatting stream between two individuals. Primarily used to facilitate the chatting stream between the user and the LLM agent to refine generated itineraries.
 
-Endpoint: POST /itineraries
-
-Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
-
-## Get Friends List
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
-
-Endpoint: POST /itineraries
+Endpoint: GET /chat
 
 Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
-
-## Add/Remove Friend from Friends List
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
-
-Endpoint: POST /itineraries
-
-Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
-
-## Accept/Reject Friend Request
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
-
-Endpoint: POST /itineraries
-
-Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
+| Key | Container | Description |
+|-----|-----|-----|
+| user | JSON | The sender of chats |
+| receiver | JSON | The receiver of chats |
 
 ## Upload/Remove Photo
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
 
-Endpoint: POST /itineraries
+Endpoint: POST /photos
 
 Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
-
-## Get Location GeoJSON Data
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
-
-Endpoint: POST /itineraries
-
-Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
+| Key| Container | Description |
+|-----|-----|-----|
+| image | Multipart form | The image the user took and uploaded |
+| location | GeoJSON | Location data from user's device used to locate them as added context |
+| query | JSON | The questions or info the user is looking for. Can be left blank |
 
 # Third-Party APIs
 
