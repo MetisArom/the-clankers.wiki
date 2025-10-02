@@ -103,13 +103,9 @@ Request Parameters:
 |-----|-----|-----|
 | output | URL | The output type to receive, either JSON or XML |
 | place_id | URL | A text identifier to uniquely identify a place |
-| | | |
-| | | |
-| | | |
-| | | |
-fields
-language
-region
-reviews_no_translations 
-reviews_sort
-sessiontoken
+| fields | URL | Comma separated list of types of place data info to return |
+| language | URL | The language to return place data info in |
+| region | URL | The region code specified as ccTLD |
+| reviews_no_translations | URL | Boolean to determine if review translations should be disabled or not |
+| reviews_sort | URL | The sorting method to use for displaying reviews |
+| sessiontoken | URL | A random string identifies the autocomplete session for billing |
