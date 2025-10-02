@@ -66,41 +66,50 @@ Request Parameters:
 # Third-Party APIs
 
 ## Gemini Image Recognition
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
+https://ai.google.dev/gemini-api/docs/image-understanding
+This endpoint allows for using the Gemini LLM to perform image recognition to facilitate landmark context from uploaded user images.
 
-Endpoint: POST /itineraries
+Endpoint: POST /v1beta/models/gemini-2.5-flash:generateContent
 
 Request Parameters:
-| Key| Container | Type | Description |
+| Key| Container | Description |
 |-----|-----|-----|-----|
-|  |  |  |  |
+| model | JSON | The model to use for image recognition |
+| contents | JSONArray | the inputs to feed towards the Gemini model, including the image and queries |
 
 ## OSRM Routing
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
-
-Endpoint: POST /itineraries
-
-Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
-
-## Google Maps Legacy Place API
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
-
-Endpoint: POST /itineraries
+This endpoint allows user to obtain routing information with a number of parameters to manage their trip.
+https://project-osrm.org/docs/v5.5.1/api/#nearest-service
+Endpoint: GET /route/v1/
 
 Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
+| Key| Container | Description |
+|-----|-----|-----|
+| alternatives | URL | Boolean for searching for alternative routes is allowed |
+| steps | URL | Boolean for returning steps for each route leg |
+| annotations | URL | Boolean for returning metadata for each coordinate along route geometry |
+| geometries | URL | Determine format of returned route, either polyline, polyline6, or geojson |
+| overview | URL | Determines level of detail of overview geometry |
+| continue_straight | URL | Option for making routes as direct as possible even if slower |
 
-## Google Credential Manager
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
+## Google Maps Legacy Place Details API
+https://developers.google.com/maps/documentation/places/web-service/legacy/details
+This endpoint allows users to receive detailed information for the places along their itinerary including.
 
-Endpoint: POST /itineraries
+Endpoint: GET /maps/api/place/details/output?parameters
 
 Request Parameters:
-| Key| Container | Type | Description |
-|-----|-----|-----|-----|
-|  |  |  |  |
+| Key| Container | Description |
+|-----|-----|-----|
+| output | URL | The output type to receive, either JSON or XML |
+| place_id | URL | A text identifier to uniquely identify a place |
+| | | |
+| | | |
+| | | |
+| | | |
+fields
+language
+region
+reviews_no_translations 
+reviews_sort
+sessiontoken
