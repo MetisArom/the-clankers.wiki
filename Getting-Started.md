@@ -34,21 +34,24 @@ On Mac:
 
 ## Install Python 3
 
+<!--## Acessing Postgres and Creating the Database
+### Acessing the Postgres Shell on Windows
+- Search `psql` in the start menu and select `SQL Shell (psql)`
+- Hit Enter for Server [localhost], Database [postgres], Port [5432], and Username [postgres]
+    - If any of the values in brackets are not the same on your machine, enter the corresponding value.
+- Type in the password you set for user `postgres` during setup-->
+
 # Environment Setup
 ## Clone the Repository
 
 ## Setup Python venv
 
+### Creating the Database
+Once you're in the postgres shell, run the commands `CREATE DATABASE tripview;` and `\c tripview;` to connect to the tripview database.
+
 ## Open Project in Android Studio
 
 # Run the App
-## Running Postgres and Creating the Database
-### Acessing the Postgres Shell on Windows
-- Search `psql` in the start menu and select `SQL Shell (psql)`
-- Hit Enter for Server [localhost], Database [postgres], Port [5432], and Username [postgres]
-    - If any of the values in brackets are not the same on your machine, enter the corresponding value.
-- Type in the password you set for user `postgres` during setup
-### Creating the Database
 
 ## Running the Backend
 
