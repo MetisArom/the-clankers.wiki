@@ -58,6 +58,8 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 # Environment Setup
 ## Clone the Repository
 
+Clone the repository using a method of your choice. From the CLI, you can run `git clone git@github.com:MetisArom/the-clankers.git` or `git clone https://github.com/MetisArom/the-clankers.git`. By default, the repository will clone into a new folder titled `the-clankers`.
+
 ## Setup Python venv
 You will want to create a Python virtual environment to install all your dependencies in. To do this, follow these steps:
 
