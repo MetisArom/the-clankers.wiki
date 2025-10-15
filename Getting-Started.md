@@ -39,8 +39,11 @@ We will create the database later.
 
 # Run the App
 ## Running Postgres and Creating the Database
-### Running Postgres on Windows
-
+### Acessing the Postgres Shell on Windows
+- Search `psql` in the start menu and select `SQL Shell (psql)`
+- Hit Enter for Server [localhost], Database [postgres], Port [5432], and Username [postgres]
+    - If any of the values in brackets are not the same on your machine, enter the corresponding value.
+- Type in the password you set for user `postgres` during setup
 ### Creating the Database
 
 ## Running the Backend
