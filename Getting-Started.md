@@ -80,6 +80,8 @@ You will want to create a Python virtual environment to install all your depende
 ## Creating the Database
 Once you're in the virtual environment and all libraries are installed, run `python setup_db.py`
 
+**This script also resets the database if you need.**
+
 ## Open Project in Android Studio
 In Android Studio, navigate to the `File > Open` button and select `the-clankers/[FRONTEND FOLDER NAME]` in the folder selection dialog.
 
