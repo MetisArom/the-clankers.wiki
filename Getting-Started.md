@@ -60,6 +60,12 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 
 Clone the repository using a method of your choice. From the CLI, you can run `git clone git@github.com:MetisArom/the-clankers.git` or `git clone https://github.com/MetisArom/the-clankers.git`. By default, the repository will clone into a new folder titled `the-clankers`.
 
+## Setup backend .env file
+- Open the `the-clankers/[BACKEND FOLDER NAME]` directory.
+- Find the file `.env.example` and make a copy.
+- Rename your copy to `.env`
+- Enter `.env` copy and change `DB_PASSWORD=password` to `DB_PASSWORD=[the password for postgres on your machine]`
+
 ## Setup Python venv
 You will want to create a Python virtual environment to install all your dependencies in. To do this, follow these steps:
 
