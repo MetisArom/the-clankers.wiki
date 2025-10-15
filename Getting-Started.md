@@ -26,6 +26,10 @@ On Windows: https://www.postgresql.org/download/windows/
 - Use default locale
 We will create the database later.
 
+On Mac:
+
+- Run `brew install postgresql`
+
 ## Downloading and Configuring Android Studio
 
 ## Install Python 3
