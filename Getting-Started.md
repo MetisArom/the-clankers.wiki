@@ -14,9 +14,16 @@ Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project
 > * backend database dependencies, https://www.postgresql.org/
 # Dependencies
 ## Downloading Postgres
-You must have a postgres server running locally in order to run TripView. Download version 18.0. Download links for postgres are below.:
+You must have a postgres server running locally in order to run TripView. Download version 18.0. Download links and instructions for postgres are below.:
+
 On Windows: https://www.postgresql.org/download/windows/
 
+- Run the provided installer
+- Install all components
+- Use any directories you want
+- Use any superuser password you want
+- Use port 5432
+- Use default locale
 We will create the database later.
 
 ## Downloading and Configuring Android Studio
@@ -32,6 +39,9 @@ We will create the database later.
 
 # Run the App
 ## Running Postgres and Creating the Database
+### Running Postgres on Windows
+
+### Creating the Database
 
 ## Running the Backend
 
