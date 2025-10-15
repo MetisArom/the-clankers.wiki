@@ -62,7 +62,7 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 Clone the repository using a method of your choice. From the CLI, you can run `git clone git@github.com:MetisArom/the-clankers.git` or `git clone https://github.com/MetisArom/the-clankers.git`. By default, the repository will clone into a new folder titled `the-clankers`.
 
 ## Setup backend .env file
-- Open the `the-clankers/[BACKEND FOLDER NAME]` directory.
+- Open the `the-clankers/backend` directory.
 - Find the file `.env.example` and make a copy.
 - Rename your copy to `.env`
 - Enter `.env` copy and change `DB_PASSWORD=password` to `DB_PASSWORD=[the password for postgres on your machine]`
@@ -70,7 +70,7 @@ Clone the repository using a method of your choice. From the CLI, you can run `g
 ## Setup Python venv
 You will want to create a Python virtual environment to install all your dependencies in. To do this, follow these steps:
 
-- Open a Terminal in the `the-clankers/[BACKEND FOLDER NAME]` directory.
+- Open a Terminal in the `the-clankers/backend` directory.
 - Run `python -m venv env`
     - If Python was not found, try `python3 -m venv env`.
 - Run `./env/Scripts/activate` on Windows or `source env/bin/activate` on Mac/Linux to start working in the virtual environment
@@ -83,12 +83,12 @@ Once you're in the virtual environment and all libraries are installed, run `pyt
 **This script also resets the database if you need.**
 
 ## Open Project in Android Studio
-In Android Studio, navigate to the `File > Open` button and select `the-clankers/[FRONTEND FOLDER NAME]` in the folder selection dialog.
+In Android Studio, navigate to the `File > Open` button and select `the-clankers/TripView` in the folder selection dialog.
 
 # Run the App
 
 ## Running the Backend
-In a terminal within the `the-clankers/[BACKEND FOLDER NAME]` directory, run `python app.py`
+In a terminal within the `the-clankers/backend` directory, run `python app.py`
 
 ### Testing
 To test all is working, run `curl http://localhost:5000/`. On Windows, visit in a web browser. You should see the following:
