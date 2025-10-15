@@ -29,6 +29,7 @@ We will create the database later.
 On Mac:
 
 - Run `brew install postgresql`
+    - If this does not work, just go to the postgres website
 
 ## Downloading and Configuring Android Studio
 
