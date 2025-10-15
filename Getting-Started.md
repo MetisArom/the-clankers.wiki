@@ -60,10 +60,11 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 
 ## Setup Python venv
 
-### Creating the Database
+## Creating the Database
 Once you're in the postgres shell, run the commands `CREATE DATABASE tripview;` and `\c tripview;` to connect to the tripview database.
 
 ## Open Project in Android Studio
+In Android Studio, navigate to the `File > Open` button and select `the-clankers/[FRONTEND FOLDER NAME]` in the folder selection dialog.
 
 # Run the App
 
