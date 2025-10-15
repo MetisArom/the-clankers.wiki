@@ -59,9 +59,17 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 ## Clone the Repository
 
 ## Setup Python venv
+You will want to create a Python virtual environment to install all your dependencies in. To do this, follow these steps:
+
+- Open a Terminal in the `the-clankers/[BACKEND FOLDER NAME]` directory.
+- Run `python -m venv env`
+    - If Python was not found, try `python3 -m venv env`.
+- Run `./env/Scripts/activate` on Windows or `source env/bin/activate` on Mac/Linux to start working in the virtual environment
+    - You must do this every time you want to do anything in the virtual environment like run the backend
+- Run `pip install -r requirements.txt` to install all needed libraries
 
 ## Creating the Database
-Once you're in the postgres shell, run the commands `CREATE DATABASE tripview;` and `\c tripview;` to connect to the tripview database.
+Once you're in the virtual environment and all libraries are installed, run `python setup_db.py`
 
 ## Open Project in Android Studio
 In Android Studio, navigate to the `File > Open` button and select `the-clankers/[FRONTEND FOLDER NAME]` in the folder selection dialog.
@@ -69,5 +77,11 @@ In Android Studio, navigate to the `File > Open` button and select `the-clankers
 # Run the App
 
 ## Running the Backend
+In a terminal within the `the-clankers/[BACKEND FOLDER NAME]` directory, run `python app.py`
+
+### Testing
+To test all is working, run `curl http://localhost:5000/`. On Windows, visit in a web browser. You should see the following:
+
+`{"message": "TripView API is running and connected to PostgreSQL!"}`
 
 ## Building and Running Frontend in Android Studio
