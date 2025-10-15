@@ -32,7 +32,21 @@ On Mac:
 
 ## Downloading and Configuring Android Studio
 
+- Download the Android studio installer from https://developer.android.com/studio
+- Run the installer
+- Follow the instructions under the "Setting up Android Studio" section here: https://reactive.eecs.umich.edu/asns/getting-started-android#setting-up-android-studio
+- Follow the instructions under the "On an emulator" section here: https://reactive.eecs.umich.edu/asns/getting-started-android#on-an-emulator
+    - It is important that you use Android API Level 36
+
 ## Install Python 3
+
+On Windows:
+
+These instructions were written with Python [3.13](https://www.python.org/downloads/release/python-3139/). Later versions should not pose issues.
+- Go to https://www.python.org/downloads/
+- Click into the latest release
+- Download the Windows installer (64-bit)
+- Install using downloaded installer
 
 <!--## Acessing Postgres and Creating the Database
 ### Acessing the Postgres Shell on Windows
