@@ -23,12 +23,16 @@ We will create the database later.
 
 ## Install Python 3
 
-# Clone the Repository
+# Environment Setup
+## Clone the Repository
 
-# Setup Python venv
+## Setup Python venv
 
-# Running Postgres and Creating the Database
+## Open Project in Android Studio
 
-# Running the Backend
+# Run the App
+## Running Postgres and Creating the Database
 
-# Building and Running Frontend in Android Studio
+## Running the Backend
+
+## Building and Running Frontend in Android Studio
