@@ -12,3 +12,23 @@ Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project
 > * https://project-osrm.org/docs/v5.24.0/api/#
 * PostgreSQL
 > * backend database dependencies, https://www.postgresql.org/
+# Dependencies
+## Downloading Postgres
+You must have a postgres server running locally in order to run TripView. Download version 18.0. Download links for postgres are below.:
+On Windows: https://www.postgresql.org/download/windows/
+
+We will create the database later.
+
+## Downloading and Configuring Android Studio
+
+## Install Python 3
+
+# Clone the Repository
+
+# Setup Python venv
+
+# Running Postgres and Creating the Database
+
+# Running the Backend
+
+# Building and Running Frontend in Android Studio
