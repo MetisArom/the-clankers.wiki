@@ -1,18 +1,4 @@
-Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project we may rely on directly: 
-
-* Google Maps / Navigation SDK: for interactive maps and trip destination information 
-> * https://developers.google.com/maps/documentation
-> * Google Maps Legacy Place API: https://developers.google.com/maps/documentation/places/web-service/overview
-* * LLM API: Gemini (for handling prompts from user input (text, image, location data), image recognition, and generating responses)
-> * https://ai.google.dev/api
-* Google OAuth Provider: For authentication and user identification via email
-> * https://developers.google.com/identity
-* Google Routes/OSRM API: for getting driving directions between destinations
-> * https://developers.google.com/maps/documentation/routes/compute-route-over
-> * https://project-osrm.org/docs/v5.24.0/api/#
-* PostgreSQL
-> * backend database dependencies, https://www.postgresql.org/
-# Dependencies
+# Setup Dependencies
 ## Downloading Postgres
 You must have a postgres server running locally in order to run TripView. Download version 18.0. Download links and instructions for postgres are below.:
 
@@ -97,3 +83,19 @@ To test all is working, run `curl http://localhost:5000/`. On Windows, visit in 
 
 ## Building and Running Frontend in Android Studio
 Your copy of the frontend will likely take a minute to do a gradle sync when you first open it. Once that is done, you should see a green run button in the top bar. Click this and the frontend will build and run on an emulated device. You may need to create and select a device within the Device Manager.
+
+# Dependencies List
+Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project we may rely on directly: 
+
+* Google Maps / Navigation SDK: for interactive maps and trip destination information 
+> * https://developers.google.com/maps/documentation
+> * Google Maps Legacy Place API: https://developers.google.com/maps/documentation/places/web-service/overview
+* * LLM API: Gemini (for handling prompts from user input (text, image, location data), image recognition, and generating responses)
+> * https://ai.google.dev/api
+* Google OAuth Provider: For authentication and user identification via email
+> * https://developers.google.com/identity
+* Google Routes/OSRM API: for getting driving directions between destinations
+> * https://developers.google.com/maps/documentation/routes/compute-route-over
+> * https://project-osrm.org/docs/v5.24.0/api/#
+* PostgreSQL
+> * backend database dependencies, https://www.postgresql.org/
