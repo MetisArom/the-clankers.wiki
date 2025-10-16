@@ -96,3 +96,4 @@ To test all is working, run `curl http://localhost:5000/`. On Windows, visit in 
 `{"message": "TripView API is running and connected to PostgreSQL!"}`
 
 ## Building and Running Frontend in Android Studio
+Your copy of the frontend will likely take a minute to do a gradle sync when you first open it. Once that is done, you should see a green run button in the top bar. Click this and that will build the frontend and run it on an emulated device. You may need to create and select a device within the Device Manager.
