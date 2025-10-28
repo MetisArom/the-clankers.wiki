@@ -237,6 +237,8 @@ Response Format:
 Look into backend/sample_genai_trip.txt file for the response format returned from the LLM.
 
 
+## PARTY MANAGEMENT (Owner Controlled)
+
 
 # Third-Party APIs
 
