@@ -115,18 +115,21 @@ Response Format:
                 "firstname": other_user.firstname,
                 "lastname": other_user.lastname
             },
+           ...
         "incoming_requests": {
                 "user_id": other_user.user_id,
                 "username": other_user.username,
                 "firstname": other_user.firstname,
                 "lastname": other_user.lastname
             },
+            ...
         "outgoing_requests": {
                 "user_id": other_user.user_id,
                 "username": other_user.username,
                 "firstname": other_user.firstname,
                 "lastname": other_user.lastname
-            }
+            },
+            ...
 }
 ```
 ##  Send Itinerary Form
