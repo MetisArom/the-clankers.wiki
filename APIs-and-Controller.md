@@ -18,6 +18,20 @@ dislikes | JSON | (Optional) User’s general travel dislikes/preferences
 Response:
 Returns a JSON object containing a success message, JWT access token, and user details.
 
+Response Format:
+{
+        "message": "User created successfully",
+        "access_token": access_token,
+        "user": {
+            "id": new_user.user_id,
+            "username": new_user.username,
+            "firstname": new_user.firstname,
+            "lastname": new_user.lastname,
+            "likes": new_user.likes,
+            "dislikes": new_user.dislikes
+        }
+}
+
 ##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
