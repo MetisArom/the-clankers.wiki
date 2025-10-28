@@ -2,7 +2,7 @@
 
 ## USER ENDPOINTS
 
-### Create User
+## Create User
 This endpoint allows new users to register by creating a user account with a username, password, and optional personal preferences. The password is securely hashed before storage, and a JWT access token is generated upon successful registration.
 
 Endpoint: POST /create_user
@@ -34,7 +34,7 @@ Response Format:
 }
 ```
 
-### Login User
+## Login User
 This endpoint authenticates a user by verifying their username and password. Upon successful authentication, it generates a new JWT token for authorization in future requests.
 
 Endpoint: POST /login
@@ -63,7 +63,7 @@ Response Format:
     }
 ```
 
-### Edit User Info
+## Edit User Info
 Allows authenticated users to update specific personal information fields such as first name, last name, likes, and dislikes.
 
 Endpoint: POST /edit_user
@@ -99,7 +99,7 @@ Response Format:
 
 ## FRIENDSHIP ENDPOINTS
 
-### Get Friends and Requests
+## Get Friends and Requests
 Retrieves the user’s list of confirmed friends and any pending incoming or outgoing friend requests.
 
 Endpoint: GET /friends
@@ -136,7 +136,7 @@ Response Format:
 }
 ```
 
-### Send Friend Request
+## Send Friend Request
 Allows the authenticated user to send a friend request to another user.
 
 Endpoint: POST /friends/request
