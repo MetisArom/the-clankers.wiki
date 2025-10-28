@@ -67,7 +67,9 @@ Response Format:
 Allows authenticated users to update specific personal information fields such as first name, last name, likes, and dislikes.
 
 Endpoint: POST /edit_user
+
 Authorization: Requires valid JWT token in header
+
 Authorization: Bearer <access_token>
 
 Key | Container | Description
@@ -101,6 +103,7 @@ Response Format:
 Retrieves the user’s list of confirmed friends and any pending incoming or outgoing friend requests.
 
 Endpoint: GET /friends
+
 Authorization: Requires JWT token
 
 Response:
@@ -137,6 +140,7 @@ Response Format:
 Allows the authenticated user to send a friend request to another user.
 
 Endpoint: POST /friends/request
+
 Authorization: Requires JWT token
 
 Key | Container | Description
