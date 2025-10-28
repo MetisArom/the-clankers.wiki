@@ -1,6 +1,8 @@
 # API
 
-## Send Itinerary Form
+## USER ENDPOINTS
+
+##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
 Endpoint: POST /make-itinerary
