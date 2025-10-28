@@ -197,22 +197,21 @@ Returns a list of users with their friendship status (none, friends, pending_out
 Response Format:
 ```json
 [
-{
+         {
             "user_id": user.user_id,
             "username": user.username,
             "firstname": user.firstname,
             "lastname": user.lastname,
             "status": status
-},
-{
+         },
+         {
             "user_id": user.user_id,
             "username": user.username,
             "firstname": user.firstname,
             "lastname": user.lastname,
             "status": status
-},
-...
-
+          },
+         ...
 ]
 ```
 
