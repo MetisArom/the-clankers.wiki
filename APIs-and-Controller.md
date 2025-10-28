@@ -15,6 +15,9 @@ fullname | JSON | User’s full name
 likes | JSON | (Optional) User’s general travel likes/preferences
 dislikes | JSON | (Optional) User’s general travel dislikes/preferences
 
+Response:
+Returns a JSON object containing a success message, JWT access token, and user details.
+
 ##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
