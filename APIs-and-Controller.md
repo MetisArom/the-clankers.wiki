@@ -34,6 +34,35 @@ Response Format:
 }
 ```
 
+### Login User
+This endpoint authenticates a user by verifying their username and password. Upon successful authentication, it generates a new JWT token for authorization in future requests.
+
+Endpoint: POST /login
+
+Key | Container | Description
+-- | -- | --
+username | JSON | Registered username of the user
+password | JSON | Password associated with the username
+
+Response:
+Returns a JSON object with the login success message, JWT token, and basic user info.
+
+Response Format:
+```json
+{
+        "message": "Login successful",
+        "access_token": access_token,
+        "user": {
+            "id": user.user_id,
+            "username": user.username,
+            "firstname": user.firstname,
+            "lastname": user.lastname,
+            "likes": user.likes,
+            "dislikes": user.dislikes
+        }
+    }
+```
+
 ##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
