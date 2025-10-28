@@ -150,70 +150,71 @@ user_id | JSON | The user ID of the person to send a friend request to
 Response:
 Returns a confirmation message when the request is successfully sent.
 
+## Accept Friend Request
+Accepts a pending friend request from another user.
 
+Endpoint: POST /friends/accept
 
-##  Send Itinerary Form
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
+Authorization: Requires JWT token
 
-Endpoint: POST /make-itinerary
+Key | Container | Description
+-- | -- | --
+user_id | JSON | The user ID of the person whose friend request is being accepted
 
-Request Parameters:
-Form including destinations, dates, price ranges, number of itineraries to generate, and more user preferences
-| Key| Container | Description |
-|-----|-----|-----|
-| user_id | Multipart Form | Unique user identifier |
-| destinations | Multipart Form | List of geographic locations of interest |
-| date_start | Multipart Form | Date user wants to begin travel on |
-| date_end | Multipart Form | Date user wants to begin end on |
-| price_limit | Multipart Form | Total spending limit a user has for the trip |
+Response:
+Returns confirmation that the friend request was accepted and relationship updated.
 
-## Get Itineraries
-This endpoint allows users to obtain itineraries. Activated either when looking at archived itineraries or selecting 
+## Decline Friend Request
+Allows the user to decline an incoming friend request.
 
-Endpoint: GET /itineraries
+Endpoint: POST /friends/decline
 
-Request Parameters:
-| Key| Container | Description |
-|-----|-----|-----|
-| count | JSON | The number of itineraries to retrieve |
-| type | JSON | Determines if retrieved itineraries are active, archived, or all |
+Authorization: Requires JWT token
 
-## Send Chat to LLM
-This endpoint allows users to communicate with an LLM chatbot to get purely informational context about their current itinerary to make better decisions and learn more.
+Key | Container | Description
+-- | -- | --
+user_id | JSON | The user ID of the person whose request is being declined
 
-Endpoint: POST /chat
+Response:
+Returns confirmation message that the request was declined.
 
-Request Parameters:
-| Key| Container | Description |
-|-----|-----|-----|
-| model | JSON | The type of to query on the LLM endpoint |
-| user | JSON | The identifier/name for the user sending the chat |
-| messages | JSONArray | The list of messages the user has sent to this LLM to form context |
-| itinerary | JSON | Context from the current user's itinerary |
-| timestamp | JSON | The time the chat was sent |
+## Search for Users, for Add Friends feature
+Performs a live/debounced username search to find other users by username. Used in the “Add Friends” page for type-ahead user search.
 
-## Get Chats
-This endpoint serves as the source for a chatting stream between two individuals. Primarily used to facilitate the chatting stream between the user and the LLM agent to refine generated itineraries.
+Endpoint: GET /friends/search
 
-Endpoint: GET /chat
+Authorization: Requires JWT token
 
-Request Parameters:
-| Key | Container | Description |
-|-----|-----|-----|
-| user | JSON | The sender of chats |
-| receiver | JSON | The receiver of chats |
+Key | Container | Description
+-- | -- | --
+q | URL | Partial or full username to search for
 
-## Upload/Remove Photo
-This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and creates a new itinerary object in the system.
+This is the URL parameter. The full url will hence be https://api_url/friends/search?q=username
 
-Endpoint: POST /photos
+Response:
+Returns a list of users with their friendship status (none, friends, pending_outgoing, pending_incoming).
 
-Request Parameters:
-| Key| Container | Description |
-|-----|-----|-----|
-| image | Multipart form | The image the user took and uploaded |
-| location | GeoJSON | Location data from user's device used to locate them as added context |
-| query | JSON | The questions or info the user is looking for. Can be left blank |
+Response Format:
+```json
+[
+{
+            "user_id": user.user_id,
+            "username": user.username,
+            "firstname": user.firstname,
+            "lastname": user.lastname,
+            "status": status
+},
+{
+            "user_id": user.user_id,
+            "username": user.username,
+            "firstname": user.firstname,
+            "lastname": user.lastname,
+            "status": status
+},
+...
+
+]
+```
 
 # Third-Party APIs
 
