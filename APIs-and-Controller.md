@@ -95,6 +95,40 @@ Response Format:
     }
 ```
 
+## FRIENDSHIP ENDPOINTS
+
+### Get Friends and Requests
+Retrieves the user’s list of confirmed friends and any pending incoming or outgoing friend requests.
+
+Endpoint: GET /friends
+Authorization: Requires JWT token
+
+Response:
+Returns three arrays — confirmed friends, incoming requests, and outgoing requests.
+
+Response Format:
+```json
+{
+        "friends": {
+                "user_id": other_user.user_id,
+                "username": other_user.username,
+                "firstname": other_user.firstname,
+                "lastname": other_user.lastname
+            },
+        "incoming_requests": {
+                "user_id": other_user.user_id,
+                "username": other_user.username,
+                "firstname": other_user.firstname,
+                "lastname": other_user.lastname
+            },
+        "outgoing_requests": {
+                "user_id": other_user.user_id,
+                "username": other_user.username,
+                "firstname": other_user.firstname,
+                "lastname": other_user.lastname
+            }
+}
+```
 ##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
