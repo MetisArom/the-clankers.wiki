@@ -63,6 +63,38 @@ Response Format:
     }
 ```
 
+### Edit User Info
+Allows authenticated users to update specific personal information fields such as first name, last name, likes, and dislikes.
+
+Endpoint: POST /edit_user
+Authorization: Requires valid JWT token in header
+Authorization: Bearer <access_token>
+
+Key | Container | Description
+-- | -- | --
+firstname | JSON | User’s first name
+lastname | JSON | User’s last name
+likes | JSON | Updated user travel likes/preferences
+dislikes | JSON | Updated user travel dislikes/preferences
+
+Response:
+Returns updated user information and confirmation message.
+
+Response Format:
+```json
+{
+        "message": "User updated successfully",
+        "user": {
+            "id": user.user_id,
+            "username": user.username,
+            "firstname": user.firstname,
+            "lastname": user.lastname,
+            "likes": user.likes,
+            "dislikes": user.dislikes
+        }
+    }
+```
+
 ##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
