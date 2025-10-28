@@ -132,6 +132,22 @@ Response Format:
             ...
 }
 ```
+
+### Send Friend Request
+Allows the authenticated user to send a friend request to another user.
+
+Endpoint: POST /friends/request
+Authorization: Requires JWT token
+
+Key | Container | Description
+-- | -- | --
+user_id | JSON | The user ID of the person to send a friend request to
+
+Response:
+Returns a confirmation message when the request is successfully sent.
+
+
+
 ##  Send Itinerary Form
 This endpoint allows users to submit a new itinerary. The API processes the itinerary form data and sends it to an LLM agent within the backend, then processes the output to create a new itinerary object within the current trip object.
 
