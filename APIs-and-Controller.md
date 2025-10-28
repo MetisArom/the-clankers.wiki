@@ -239,7 +239,83 @@ Look into backend/sample_genai_trip.txt file for the response format returned fr
 
 ## PARTY MANAGEMENT (Owner Controlled)
 
+## Invite Member to Trip
+This endpoint allows the trip owner to invite a confirmed friend to join their trip.
+Ownership is verified through the JWT token — the user making the request must be the trip’s owner.
+Only confirmed friends can be invited.
 
+Endpoint: POST /party/invite
+
+Authorization: Requires JWT token
+
+Key | Container | Description
+-- | -- | --
+friend_id | JSON | The ID of the friend to invite
+trip_id | JSON | The trip ID for which the invitation is being sent
+
+
+Response Example:
+```json
+{
+  "message": "User 42 invited to trip 17"
+}
+```
+
+## Remove Member from Trip
+This endpoint allows the trip owner to remove an existing member from their trip. Ownership is verified automatically via the JWT token.
+
+Endpoint: POST /party/remove
+
+Authorization: Requires JWT token
+
+Key | Container | Description
+-- | -- | --
+friend_id | JSON | The ID of the member to remove
+trip_id | JSON | The trip ID from which to remove the member
+
+Response Example:
+```json
+{
+  "message": "User 42 removed from trip 17",
+  "removed_by": 5
+}
+```
+
+## View Party Members in a Trip
+This endpoint allows any trip participant — owner or member — to view all participants in a specific trip.
+Access is restricted: users who are not part of the trip will receive a 403 error.
+
+Endpoint: GET /party/{trip_id}
+
+Authorization: Requires JWT token
+
+Key | Type | Description
+-- | -- | --
+trip_id | URL | The unique identifier of the trip
+
+This is a URL Parameter. The full URL will hence be https://api_url/party/3 for trip_id == 3.
+
+Response Example:
+```json
+{
+  "trip_id": 17,
+  "owner_id": 5,
+  "members": [
+    {
+      "user_id": 5,
+      "username": "Frank",
+      "firstname": "Frank",
+      "lastname": "asdf"
+    },
+    {
+      "user_id": 42,
+      "username": "charlie",
+      "firstname": "Charlie",
+      "lastname": "asdf"
+    }
+  ]
+}
+```
 # Third-Party APIs
 
 ## Gemini Image Recognition
