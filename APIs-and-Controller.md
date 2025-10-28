@@ -214,6 +214,29 @@ Response Format:
          ...
 ]
 ```
+## TRIP ENDPOINTS
+
+## Create new Trip. (Send form to LLM)
+This endpoint allows the user to generate AI-powered trip itineraries using Gemini LLM based on destination, trip-specific preferences, and user-level preferences. The LLM returns structured JSON trip data containing stops and activities.
+
+Endpoint: POST /trips/create
+
+Authorization: Requires JWT token
+
+Key | Container | Description
+-- | -- | --
+destination | JSON | Primary destination for the trip
+num_versions | JSON | Number of itinerary versions to generate (1-5)
+likes | JSON | Trip-specific likes (override user-level preferences) (optional)
+dislikes | JSON | Trip-specific dislikes (override user-level preferences) (optional)
+
+Response:
+Returns structured AI-generated trip itineraries following the strict JSON schema.
+
+Response Format:
+Look into backend/sample_genai_trip.txt file for the response format returned from the LLM.
+
+
 
 # Third-Party APIs
 
