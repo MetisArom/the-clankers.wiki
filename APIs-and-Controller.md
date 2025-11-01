@@ -237,6 +237,30 @@ Response Format:
 Look into backend/sample_genai_trip.txt file for the response format returned from the LLM.
 
 
+## Get Trip Info
+This endpoint returns information stored within the DB record for the specified trip.
+
+Endpoint: GET /trip/{trip_id}/info
+
+Authorization: Requires JWT token
+
+Key | Type | Description
+-- | -- | --
+trip_id | URL | The unique identifier of the trip
+
+This is a URL Parameter. The full URL will hence be https://api_url/trip/3/info for trip_id == 3.
+
+Response Example:
+```json
+{
+  "trip_id": 17,
+  "owner_id": 5,
+  "status": "archived",
+  "driving_polyline": "{wr~FhiyuOeBriJ",
+  "driving_polyline_timestamp": 1762019914,
+}
+```
+
 ## PARTY MANAGEMENT (Owner Controlled)
 
 ## Invite Member to Trip
