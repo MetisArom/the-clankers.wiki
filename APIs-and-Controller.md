@@ -261,6 +261,10 @@ Response Example:
 }
 ```
 
+## CAMERA ENDPOINTS
+
+##
+
 ## PARTY MANAGEMENT (Owner Controlled)
 
 ## Invite Member to Trip
