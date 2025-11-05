@@ -2,7 +2,7 @@
 
 ## USER ENDPOINTS
 
-## Create User
+### Create User
 This endpoint allows new users to register by creating a user account with a username, password, and optional personal preferences. The password is securely hashed before storage, and a JWT access token is generated upon successful registration.
 
 Endpoint: POST /create_user
