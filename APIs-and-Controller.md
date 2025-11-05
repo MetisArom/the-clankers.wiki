@@ -34,7 +34,7 @@ Response Format:
 }
 ```
 
-## Login User
+### Login User
 This endpoint authenticates a user by verifying their username and password. Upon successful authentication, it generates a new JWT token for authorization in future requests.
 
 Endpoint: POST /login
@@ -63,7 +63,7 @@ Response Format:
     }
 ```
 
-## Edit User Info
+### Edit User Info
 Allows authenticated users to update specific personal information fields such as first name, last name, likes, and dislikes.
 
 Endpoint: POST /edit_user
@@ -99,7 +99,7 @@ Response Format:
 
 ## FRIENDSHIP ENDPOINTS
 
-## Get Friends and Requests
+### Get Friends and Requests
 Retrieves the user’s list of confirmed friends and any pending incoming or outgoing friend requests.
 
 Endpoint: GET /friends
@@ -136,7 +136,7 @@ Response Format:
 }
 ```
 
-## Send Friend Request
+### Send Friend Request
 Allows the authenticated user to send a friend request to another user.
 
 Endpoint: POST /friends/request
@@ -150,7 +150,7 @@ user_id | JSON | The user ID of the person to send a friend request to
 Response:
 Returns a confirmation message when the request is successfully sent.
 
-## Accept Friend Request
+### Accept Friend Request
 Accepts a pending friend request from another user.
 
 Endpoint: POST /friends/accept
@@ -164,7 +164,7 @@ user_id | JSON | The user ID of the person whose friend request is being accepte
 Response:
 Returns confirmation that the friend request was accepted and relationship updated.
 
-## Decline Friend Request
+### Decline Friend Request
 Allows the user to decline an incoming friend request.
 
 Endpoint: POST /friends/decline
@@ -216,7 +216,7 @@ Response Format:
 ```
 ## TRIP ENDPOINTS
 
-## Create new Trip. (Send form to LLM)
+### Create new Trip. (Send form to LLM)
 This endpoint allows the user to generate AI-powered trip itineraries using Gemini LLM based on destination, trip-specific preferences, and user-level preferences. The LLM returns structured JSON trip data containing stops and activities.
 
 Endpoint: POST /trips/create
@@ -237,7 +237,7 @@ Response Format:
 Look into backend/sample_genai_trip.txt file for the response format returned from the LLM.
 
 
-## Get Trip Info
+### Get Trip Info
 This endpoint returns information stored within the DB record for the specified trip.
 
 Endpoint: GET /trip/{trip_id}/info
@@ -263,11 +263,29 @@ Response Example:
 
 ## CAMERA ENDPOINTS
 
-##
+### Landmark Context
+This endpoint allows the user to obtain context based on an image they take with their camera on the app intended for helping travelers identify and learn more about attractions and landmarks they encounter.
+
+Endpoint: POST /landmark_context
+
+Key | Container | Description
+-- | -- | --
+image | multipart/form | An image file taken by the user of a landmark they want context for.
+
+Response:
+Returns a JSON object containing LLM response test describing the image's context.
+
+Response Format:
+```json
+{
+        "context": "Generated context ..."
+}
+```
+Expected 201 Status Code on success.
 
 ## PARTY MANAGEMENT (Owner Controlled)
 
-## Invite Member to Trip
+### Invite Member to Trip
 This endpoint allows the trip owner to invite a confirmed friend to join their trip.
 Ownership is verified through the JWT token — the user making the request must be the trip’s owner.
 Only confirmed friends can be invited.
@@ -289,7 +307,7 @@ Response Example:
 }
 ```
 
-## Remove Member from Trip
+### Remove Member from Trip
 This endpoint allows the trip owner to remove an existing member from their trip. Ownership is verified automatically via the JWT token.
 
 Endpoint: POST /party/remove
@@ -309,7 +327,7 @@ Response Example:
 }
 ```
 
-## View Party Members in a Trip
+### View Party Members in a Trip
 This endpoint allows any trip participant — owner or member — to view all participants in a specific trip.
 Access is restricted: users who are not part of the trip will receive a 403 error.
 
