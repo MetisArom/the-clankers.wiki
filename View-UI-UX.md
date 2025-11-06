@@ -47,32 +47,68 @@ The navigation bar displays a home icon which takes the user to the home page, a
 We decided to rework the trip creation button to be included at top of trip list as a ghost button because 0% of test users were able to successfully create a trip. Each of the users trips are displayed below the create trip button so that users can easily see the trips that they have already created. Test users were able to use this page to find the trip they had created. Beneath the list of the users' trips the user can scroll down and see a list of their friend's trips and their own archived trips. 
 
 ***
-<img width="820" height="1513" alt="Screenshot 2025-11-05 184701" src="https://github.com/user-attachments/assets/52035453-8688-4265-a29c-aefdd0098899" />
+<img width="820" height="1513" alt="Screenshot 2025-11-05 184701" src="https://github.com/user-attachments/assets/52035453-8688-4265-a29c-aefdd0098899" 
+/>
+<img width="651" height="1395" alt="image" src="https://github.com/user-attachments/assets/8ec0e962-cbf7-4252-ac76-88dacc6eeddb" />
+
+<img width="382" height="875" alt="unnamed (1)" src="https://github.com/user-attachments/assets/129fe900-7393-4277-8bc4-54e956c319fd" />
+
+
+
 # **Create Trip**
-Create tip page 
-Create trip page 2
+[Trip Creation Form](https://github.com/MetisArom/the-clankers/blob/c26b258534b20f29c16acde2a1d6bccf4c4c2594/TripView/app/src/main/java/theclankers/tripview/ui/screens/TripCreationForm.kt#L4)
+
+
+[Select Itinerary Page](https://github.com/MetisArom/the-clankers/blob/c26b258534b20f29c16acde2a1d6bccf4c4c2594/TripView/app/src/main/java/theclankers/tripview/ui/screens/TripFormPt2.kt#L4)
+
+
 [Create trip page button](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/CreateTripButton.kt)
+
+
+[Toast Popup](https://github.com/MetisArom/the-clankers/blob/fc226c8eb2a47bf9a243d64840697cddb6774f61/TripView/app/src/main/java/theclankers/tripview/ui/screens/TripFormPt2.kt#L40C3-L49C6)
 
 
 The create trip workflow starts with a form that allows users to input text. Their input is sent to the LLM which uses it to create an itinerary for them. Once the LLM responds, the user is presented with a list of trip options. After selecting a preferred trip, a confirmation popup appears, indicating that the trip has been successfully created. During our usability testing, 88% were confused about whether or not they had successfully created a trip, so we added a confirmation pop up that appears when the user successfully creates a trip. Furthermore, we changed the button text to read "create trip" for the same reason. Originally, we had a dropdown feature that allowed users to preview the stops for a given proposed trips. However this confused 48% of test users so we removed this feature and only included the description. 
 
 ***
+<img width="612" height="1305" alt="Screenshot 2025-11-06 023945" src="https://github.com/user-attachments/assets/168170c6-ad7b-4424-8d29-d707e1e6dab1" />
 
-//image
 # **View Trip**
-View trip page 
 
-When a user selects a specific trip, the top bar has a navigation and edit button (the MVP will also have a chat button). Beneath this, there is a list of stops on the selected trip. Next to each stop is a checkbox that says "completed." Originally, there was no text next to the checkbox which confused 62% of users who were not able to mark a stop as complete. There is an archive trip button at the bottom. We decided to rename this button to "archived trip" from "mark trip as completed" as it confused 25% users who thought it was a save button. 
+
+[View trip page](https://github.com/MetisArom/the-clankers/blob/c26b258534b20f29c16acde2a1d6bccf4c4c2594/TripView/app/src/main/java/theclankers/tripview/ui/screens/ItineraryScreen.kt) 
+
+
+(Additional view trip functionality in MVP)
+
+
+When a user selects a specific trip, the top bar has a navigation, edit, and chat button (the MVP will implement the chat button). Beneath this, there is a list of stops on the selected trip. Next to each stop is a checkbox that says "completed." Originally, there was no text next to the checkbox which confused 62% of users who were not able to mark a stop as complete. There is an archive trip button at the bottom. We decided to rename this button to "archived trip" from "mark trip as completed" as it confused 25% users who thought it was a save button. 
 
 ***
-//image[s]
+
+# **View Stop**
+
+
+<img width="665" height="1322" alt="image" src="https://github.com/user-attachments/assets/6c056b47-b9ec-4022-bb57-a139b0813396" />
+
+
+[View stop page](https://github.com/MetisArom/the-clankers/blob/c26b258534b20f29c16acde2a1d6bccf4c4c2594/TripView/app/src/main/java/theclankers/tripview/ui/screens/StopScreen.kt)
+
+
+When a user selects a specific stop, they are taken to a screen that will be populated in the MVP. There is a button that says get direction which takes the user to google maps. Many of the test users could find this button so we did not make changes. 
+
+***
+
+<img width="650" height="1210" alt="Screenshot 2025-11-06 024456" src="https://github.com/user-attachments/assets/bae48d2c-1011-49f8-835a-c71db9886ef1" />
+
 # **Edit Trip**
-edit trip page
-//descrition 
-We added microcopy bars to imply drag and drop functionality as only 62% of our test users were able to find it. 
+[edit trip page](https://github.com/MetisArom/the-clankers/blob/c26b258534b20f29c16acde2a1d6bccf4c4c2594/TripView/app/src/main/java/theclankers/tripview/ui/screens/EditItinerary.kt)
+
+The edit trip page has an add stop button across the top. Below, there is a list of stops with a delete button and microcopy bars on each list item. We added microcopy bars to imply drag and drop functionality as only 62% of our test users were able to find it. 
 
 ***
 <img width="687" height="1351" alt="Screenshot 2025-11-05 231903" src="https://github.com/user-attachments/assets/d71e7e7e-ca5d-4d9f-83bd-c04eaa87494c" />
+
 # **Navigation**
 [Navigation page](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/NavigationScreen.kt)
 
@@ -82,6 +118,8 @@ The edit trip screen shows a map with each of the stops for the given trip marke
 ***
 
 <img width="681" height="970" alt="Screenshot 2025-11-05 184520" src="https://github.com/user-attachments/assets/36c79342-8f8e-4376-b953-f7497d9a2a7a" />
+
+
 # **Chat Window** 
 (Not implemented yet, MVP feature)
 The chat feature allows users to learn more about their trip by chatting with an LLM. It features a back button on the top, a stream of messages in the middle of the screen, and a text box on the bottom. During usability testing, there were no issues with the chat workflow so no changes were made.
