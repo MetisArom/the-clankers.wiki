@@ -52,6 +52,7 @@ Clone the repository using a method of your choice. From the CLI, you can run `g
 - Find the file `.env.example` and make a copy.
 - Rename your copy to `.env`
 - Enter `.env` copy and change `DB_PASSWORD=password` to `DB_PASSWORD=[the password for postgres on your machine]`
+- You must also change `GEMINI_API_KEY=Your_GEMINI_API_KEY` to `GEMINI_API_KEY=[Your GEMINI API KEY]` to use AI features.
 
 ## Setup Python venv
 You will want to create a Python virtual environment to install all your dependencies in. To do this, follow these steps:
