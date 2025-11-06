@@ -14,7 +14,9 @@ These resources were licensed under the [Creative Commons Attribution 4.0 Intern
 <img width="375" height="111" alt="Screenshot 2025-11-05 174744" src="https://github.com/user-attachments/assets/59c795ac-fb69-4564-b1f6-456de977f465" />
 
 # **Navigation bar**
-Github links 
+[Navigation bar file](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/navigation/BottomNavBar.kt)
+[Navigation definitions](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/navigation/NavDefinitions.kt#L22C1-L198C2)
+[Navigation Operations](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/navigation/NavDefinitions.kt#L200C1-L229C2)
 The navigation bar displays a home icon which takes the user to the home page, a camera icon which takes the user to the camera screen, a magnifying glass icon which takes the user to the friends screen, and a person icon which takes the user to the profile screen. The icon corresponding to the selected screen is highlighted. During usability testing, all of the tested users used the navigation bar to get to and from different screens, there were no changes made. 
 
 
@@ -24,40 +26,48 @@ The navigation bar displays a home icon which takes the user to the home page, a
 <img width="820" height="1016" alt="image" src="https://github.com/user-attachments/assets/a555fab8-f4b0-41c6-97a0-37f5f37f5ab6" />
 
 # **Home Page/ Trip Screen**
+[Trips/Home Screen](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/Trips.kt)
+[Create trip button](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/CreateTripButton.kt)
+[List component](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/ListComponent.kt)
+[Header text](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/HeaderText.kt)
+
 Github links
 We decided to rework the trip creation button to be included at top of trip list as a ghost button because 0% of test users were able to successfully create a trip. Each of the users trips are displayed below the create trip button so that users can easily see the trips that they have already created. Test users were able to use this page to find the trip they had created. Beneath the list of the users' trips the user can scroll down and see a list of their friend's trips and their own archived trips. 
 
 ***
 <img width="820" height="1513" alt="Screenshot 2025-11-05 184701" src="https://github.com/user-attachments/assets/52035453-8688-4265-a29c-aefdd0098899" />
 # **Create Trip**
-Github links
+Create tip page 
+Create trip page 2
+[Create trip page button](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/CreateTripButton.kt)
+
 The create trip workflow starts with a form that allows users to input text. Their input is sent to the LLM which uses it to create an itinerary for them. Once the LLM responds, the user is presented with a list of trip options. Each option can be expanded using the dropdown arrow on the right to reveal its corresponding list of stops (all tested users were able to select from the multiple trips). After selecting a preferred trip, a confirmation popup appears, indicating that the trip has been successfully created. During our usability testing, 88% were confused about whether or not they had successfully created a trip, so we added a confirmation pop up that appears when the user successfully creates a trip. Furthermore, we changed the button text to read "create trip" for the same reason.
 
 ***
 
 //image
 # **View Trip**
-Github links
+View trip page 
+
 When a user selects a specific trip, the top bar has a navigation and edit button (the MVP will also have a chat button). Beneath this, there is a list of stops on the selected trip. Next to each stop is a checkbox that says "completed." Originally, there was no text next to the checkbox which confused 62% of users who were not able to mark a stop as complete. There is an archive trip button at the bottom. We decided to rename this button to "archived trip" from "mark trip as completed" as it confused 25% users who thought it was a save button. 
 
 ***
 //image[s]
 # **Edit Trip**
-Github links
+edit trip page
 //descrition 
 We added microcopy bars to imply drag and drop functionality as only 62% of our test users were able to find it. 
 
 ***
 <img width="687" height="1351" alt="Screenshot 2025-11-05 231903" src="https://github.com/user-attachments/assets/d71e7e7e-ca5d-4d9f-83bd-c04eaa87494c" />
 # **Navigation**
-Github links
+[Navigation page](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/NavigationScreen.kt)
 The edit trip screen shows a map with each of the stops for the given trip marked as waypoints on the amp. At the bottom of the screen are two buttons, one that shows the direct route and one that shows the driving route. 62% of users did not know they could click on the stops on the map so we added text to make it clearer. Secondly, 62% of test users also were unable to find the direct route between stops so we re-worded the button to say "Show Direct Route."
 
 ***
 
 <img width="681" height="970" alt="Screenshot 2025-11-05 184520" src="https://github.com/user-attachments/assets/36c79342-8f8e-4376-b953-f7497d9a2a7a" />
 # **Chat Window** 
-Github links
 (Not implemented yet, MVP feature)
 The chat feature allows users to learn more about their trip by chatting with an LLM. It features a back button on the top, a stream of messages in the middle of the screen, and a text box on the bottom. During usability testing, there were no issues with the chat workflow so no changes were made.
 
@@ -67,7 +77,9 @@ The chat feature allows users to learn more about their trip by chatting with an
 <img width="795" height="1528" alt="Screenshot 2025-11-05 184909" src="https://github.com/user-attachments/assets/330699eb-40af-4409-a022-147519346d96" />
 
 # **Camera**
-Github links
+[Camera Page](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/CameraScreen.kt)
+[Camera Confirm Screen](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/CameraConfirmScreen.kt)
+[Landmark Context Screen](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/LandmarkContextScreen.kt)
 
 The header says "Camera" and has instructions to take a picture of a landmark to get more context on it. Below that is a preview of an image from the android camera. Beneath that is a custom capture button using an icon from Flaticon. When the user takes a picture, they are presented with a screen that shows the picture they just took and prompts them to either take a new picture (which takes them back to the original camera screen) or get context from the LLM. When the user gets context from the LLM it brings the user to another screen that has the "take new image" button at the top, displays the iamage they just took (but scaled down) and the text output from the LLM below it. There was an 100% success rate with the camera workflow so there were no changes made.
 
@@ -78,7 +90,8 @@ The header says "Camera" and has instructions to take a picture of a landmark to
 <img width="599" height="1319" alt="Screenshot 2025-11-05 232114" src="https://github.com/user-attachments/assets/6c94c9f9-286d-4963-a23f-8fe5052d1e47" />
 
 # **Search Friends**
-Github links
+[Search friends page](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/FriendsScreen.kt)
+[Search bar component](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/SearchBar.kt)
 The friends screen shows a list of friends at the top of the screen and a list of invite requests below. At the top of the screen is a search friends button that allows users to search for new friends by name. All of the test users were able to find the friends screen and search for new friends with no issue, so we didn't make any changes. 
 
 
@@ -87,7 +100,10 @@ The friends screen shows a list of friends at the top of the screen and a list o
 <img width="448" height="832" alt="Screenshot 2025-11-05 190321" src="https://github.com/user-attachments/assets/b29e927c-cce9-456c-abee-92efa6443768" />
 
 # **User Profile**
-Github links
+[Profile page](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/ProfileScreen.kt)
+[Profile component](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/ProfileComponent.kt)
+[List component](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/ListComponent.kt)
+
 At the top, there is a profile picture (generic, from the Figma material 3 design library) next to the logged in user's first name, last name, and username. Below this information is an edit profile button. Below the profile information, there is a list of the user's trips. During testing, every user was able to edit their profile and use the trip list to get to a specific list. Thus, we didn't make any changes. 
 
 ***
@@ -95,5 +111,5 @@ At the top, there is a profile picture (generic, from the Figma material 3 desig
 
 
 # **Edit user profile**
-Github links
+[Edit user profile ](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/EditProfileScreen.kt)
 The edit user profile page has text inputs for changing the first name, last name, username, likes and dislikes. If the user scrolls down and a save changes at the bottom. Our test users were able to find this page and change their information. However, we added the likes and dislikes section so that the user could specify their likes/dislikes themselves instead of the LLM inferring for them. From user feedback, in which most users indicated that they wanted the LLM to take their preferences into account, we decided to add text input so the users trust the LLM's suggestions.
