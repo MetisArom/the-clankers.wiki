@@ -48,7 +48,7 @@ Github links
 We added microcopy bars to imply drag and drop functionality as only 62% of our test users were able to find it. 
 
 ***
-//image[s]
+<img width="687" height="1351" alt="Screenshot 2025-11-05 231903" src="https://github.com/user-attachments/assets/d71e7e7e-ca5d-4d9f-83bd-c04eaa87494c" />
 # **Navigation**
 Github links
 The edit trip screen shows a map with each of the stops for the given trip marked as waypoints on the amp. At the bottom of the screen are two buttons, one that shows the direct route and one that shows the driving route. 62% of users did not know they could click on the stops on the map so we added text to make it clearer. Secondly, 62% of test users also were unable to find the direct route between stops so we re-worded the button to say "Show Direct Route."
@@ -73,17 +73,14 @@ The header says "Camera" and has instructions to take a picture of a landmark to
 
 ***
 
-//image[s]
+<img width="585" height="1207" alt="image" src="https://github.com/user-attachments/assets/d998913b-0aaf-4dc7-94de-e6ecd3b0f9a6" />
+
+<img width="599" height="1319" alt="Screenshot 2025-11-05 232114" src="https://github.com/user-attachments/assets/6c94c9f9-286d-4963-a23f-8fe5052d1e47" />
+
 # **Search Friends**
 Github links
-//Description 
+The friends screen shows a list of friends at the top of the screen and a list of invite requests below. At the top of the screen is a search friends button that allows users to search for new friends by name. All of the test users were able to find the friends screen and search for new friends with no issue, so we didn't make any changes. 
 
-***
-
-//image[s]
-# **Friend Profile**
-Github links
-//Description 
 
 ***
 
@@ -94,9 +91,9 @@ Github links
 At the top, there is a profile picture (generic, from the Figma material 3 design library) next to the logged in user's first name, last name, and username. Below this information is an edit profile button. Below the profile information, there is a list of the user's trips. During testing, every user was able to edit their profile and use the trip list to get to a specific list. Thus, we didn't make any changes. 
 
 ***
+<img width="612" height="1124" alt="Screenshot 2025-11-06 003103" src="https://github.com/user-attachments/assets/2599533b-1728-4bcd-af9f-adf81c34c1dd" />
 
-<img width="447" height="821" alt="Screenshot 2025-11-05 191031" src="https://github.com/user-attachments/assets/502853f5-bb07-4e60-bb95-c0ea4d054078" />
 
 # **Edit user profile**
 Github links
-The edit user profile page has text inputs for changing the first name, last name, username and a save changes at the bottom. Our test users were able to find this page and change their information so we did not make any changes. 
+The edit user profile page has text inputs for changing the first name, last name, username, likes and dislikes. If the user scrolls down and a save changes at the bottom. Our test users were able to find this page and change their information. However, we added the likes and dislikes section so that the user could specify their likes/dislikes themselves instead of the LLM inferring for them. From user feedback, in which most users indicated that they wanted the LLM to take their preferences into account, we decided to add text input so the users trust the LLM's suggestions.
