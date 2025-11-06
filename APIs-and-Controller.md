@@ -408,3 +408,48 @@ Request Parameters:
 | reviews_no_translations | URL | Boolean to determine if review translations should be disabled or not |
 | reviews_sort | URL | The sorting method to use for displaying reviews |
 | sessiontoken | URL | A random string identifies the autocomplete session for billing |
+
+## OSRM Routing API
+https://project-osrm.org/docs/v5.5.1/api/#route-service
+This endpoint allows us to receive a driving polyline between stops on a route. Polylines come in [Google encoded format](https://developers.google.com/maps/documentation/utilities/polylinealgorithm) and are then decoded into LatLng pairs in the frontend.
+
+Endpoint: GET https://routing.openstreetmap.de/routed-car/route/v1/driving/{coordinatesSubStr}?geometries=polyline6
+where {coordinatesSubStr} is a semicolon-seperated list of longitude and latitude tuples.
+For example: {coordinatesSubStr} = -83.7269,42.2986;-83.7753,42.2825
+
+Example request: 
+https://routing.openstreetmap.de/routed-car/route/v1/driving/-83.7269,42.2986;-83.7753,42.2825?geometries=polyline6
+
+Example response:
+```
+{
+    "code": "Ok",
+    "routes": [{
+        "legs": [{
+            "steps": [],
+            "weight": 489.1,
+            "summary": "",
+            "duration": 489.1,
+            "distance": 5072.5
+        }],
+        "weight_name": "routability",
+        "geometry": "squtoAjhhu~CltIbbOr{CpbDpiAjo@tiCphGbtCtrI`xEpJya@xl`@unBrlO`[bL|l@taA",
+        "weight": 489.1,
+        "duration": 489.1,
+        "distance": 5072.5
+    }],
+    "waypoints": [{
+        "hint": "Yw_DhEJfpIYUAAAABAAAAHYAAAAIAQAAyY_MQbJpekAFiRRDnKSlQxQAAAAEAAAAdgAAAAgBAADJdQAAam0C-ypthQLMbQL76GyFAhYA7w0AAAAA",
+        "location": [-83.726998, 42.298666],
+        "name": "Plymouth Road",
+        "distance": 10.91341369
+    }, {
+        "hint": "6YdkgC7YZIA7AAAAFwAAABEBAAAIAAAAVRYlQmNBfEG2wD1DHo-7QDsAAAAXAAAAEQEAAAgAAADJdQAAuLAB-1ouhQK8sAH7BC6FAgoAfwUAAAAA",
+        "location": [-83.775304, 42.282586],
+        "name": "Longman Lane",
+        "distance": 9.558459137
+    }]
+}
+```
+
+From this response, we take routes[0]["geometry"] and store in trip database object to later be sent to the frontend whenever changes are made to the stops on that trip. 
