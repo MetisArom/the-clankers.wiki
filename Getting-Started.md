@@ -76,6 +76,11 @@ In Android Studio, navigate to the `File > Open` button and select `the-clankers
 
 ## Running the Backend
 In a terminal within the `the-clankers/backend` directory, run `python app.py`
+- Alternatively, you can use a pre-hosted demo backend by commenting line 7 and uncommenting line 11 in `TripView/app/src/main/java/theclankers/tripview/core/Constants.kt`:
+<img width="647" height="361" alt="image" src="https://github.com/user-attachments/assets/602412b6-b291-483e-8822-cc63522351c7" />
+
+This demo backend will be shut down once the project is open-sourced.
+
 
 ### Testing
 To test all is working, run `curl http://localhost:5000/`. On Windows, visit in a web browser. You should see the following:
