@@ -1,6 +1,6 @@
 # **UI UX Flow Map**
 <img width="1416" height="1201" alt="Screenshot 2025-11-05 154323" src="https://github.com/user-attachments/assets/2049cb95-bd65-4941-8592-f7dc94c9c770" />
-Figma Prototype (limited access): [here](https://www.figma.com/design/jJBFHXkL2vsA7sonQj4sUp/TripView?node-id=0-1&t=SodGfVH2IUAmituf-1)
+Figma Prototype, limited access: [here](https://www.figma.com/design/jJBFHXkL2vsA7sonQj4sUp/TripView?node-id=0-1&t=SodGfVH2IUAmituf-1)
 
 # **UI/UX Design**
 All vector images for icons and buttons are from the [material 3 design kit](https://m3.material.io/)
