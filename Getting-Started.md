@@ -95,8 +95,7 @@ Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project
 > * https://ai.google.dev/api
 * Google OAuth Provider: For authentication and user identification via email
 > * https://developers.google.com/identity
-* Google Routes/OSRM API: for getting driving directions between destinations
-> * https://developers.google.com/maps/documentation/routes/compute-route-over
-> * https://project-osrm.org/docs/v5.24.0/api/#
+* OSRM API: for getting driving directions between destinations
+> * https://project-osrm.org/docs/v5.5.1/api/#route-service
 * PostgreSQL
 > * backend database dependencies, https://www.postgresql.org/
