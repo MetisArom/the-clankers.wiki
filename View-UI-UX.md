@@ -1,1 +1,102 @@
-Blank for now, populated later (after story map!)
+# **UI UX Flow Map**
+<img width="1416" height="1201" alt="Screenshot 2025-11-05 154323" src="https://github.com/user-attachments/assets/2049cb95-bd65-4941-8592-f7dc94c9c770" />
+Figma Prototype (limited access): [here](https://www.figma.com/design/jJBFHXkL2vsA7sonQj4sUp/TripView?node-id=0-1&t=SodGfVH2IUAmituf-1)
+
+# **UI/UX Design**
+All vector images for icons and buttons are from the [material 3 design kit](https://m3.material.io/)
+This is except the Camera Icon which is from [Flaticon's free UI Icons](https://www.flaticon.com/free-icon/camera_2956744)
+
+The generic profile picture is from Figma's [material 3 design kit](https://www.figma.com/community/file/1035203688168086460)
+
+These resources were licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+
+***
+<img width="375" height="111" alt="Screenshot 2025-11-05 174744" src="https://github.com/user-attachments/assets/59c795ac-fb69-4564-b1f6-456de977f465" />
+
+# **Navigation bar**
+Github links 
+The navigation bar displays a home icon which takes the user to the home page, a camera icon which takes the user to the camera screen, a magnifying glass icon which takes the user to the friends screen, and a person icon which takes the user to the profile screen. The icon corresponding to the selected screen is highlighted. During usability testing, all of the tested users used the navigation bar to get to and from different screens, there were no changes made. 
+
+
+***
+
+<img width="813" height="1177" alt="Screenshot 2025-11-05 183619" src="https://github.com/user-attachments/assets/fa806ab4-518a-40ea-8a41-3afe290e206b" />
+<img width="820" height="1016" alt="image" src="https://github.com/user-attachments/assets/a555fab8-f4b0-41c6-97a0-37f5f37f5ab6" />
+
+# **Home Page/ Trip Screen**
+Github links
+We decided to rework the trip creation button to be included at top of trip list as a ghost button because 0% of test users were able to successfully create a trip. Each of the users trips are displayed below the create trip button so that users can easily see the trips that they have already created. Test users were able to use this page to find the trip they had created. Beneath the list of the users' trips the user can scroll down and see a list of their friend's trips and their own archived trips. 
+
+***
+<img width="820" height="1513" alt="Screenshot 2025-11-05 184701" src="https://github.com/user-attachments/assets/52035453-8688-4265-a29c-aefdd0098899" />
+# **Create Trip**
+Github links
+The create trip workflow starts with a form that allows users to input text. Their input is sent to the LLM which uses it to create an itinerary for them. Once the LLM responds, the user is presented with a list of trip options. Each option can be expanded using the dropdown arrow on the right to reveal its corresponding list of stops (all tested users were able to select from the multiple trips). After selecting a preferred trip, a confirmation popup appears, indicating that the trip has been successfully created. During our usability testing, 88% were confused about whether or not they had successfully created a trip, so we added a confirmation pop up that appears when the user successfully creates a trip. Furthermore, we changed the button text to read "create trip" for the same reason.
+
+***
+
+//image
+# **View Trip**
+Github links
+When a user selects a specific trip, the top bar has a navigation and edit button (the MVP will also have a chat button). Beneath this, there is a list of stops on the selected trip. Next to each stop is a checkbox that says "completed." Originally, there was no text next to the checkbox which confused 62% of users who were not able to mark a stop as complete. There is an archive trip button at the bottom. We decided to rename this button to "archived trip" from "mark trip as completed" as it confused 25% users who thought it was a save button. 
+
+***
+//image[s]
+# **Edit Trip**
+Github links
+//descrition 
+We added microcopy bars to imply drag and drop functionality as only 62% of our test users were able to find it. 
+
+***
+//image[s]
+# **Navigation**
+Github links
+The edit trip screen shows a map with each of the stops for the given trip marked as waypoints on the amp. At the bottom of the screen are two buttons, one that shows the direct route and one that shows the driving route. 62% of users did not know they could click on the stops on the map so we added text to make it clearer. Secondly, 62% of test users also were unable to find the direct route between stops so we re-worded the button to say "Show Direct Route."
+
+***
+
+<img width="681" height="970" alt="Screenshot 2025-11-05 184520" src="https://github.com/user-attachments/assets/36c79342-8f8e-4376-b953-f7497d9a2a7a" />
+# **Chat Window** 
+Github links
+(Not implemented yet, MVP feature)
+The chat feature allows users to learn more about their trip by chatting with an LLM. It features a back button on the top, a stream of messages in the middle of the screen, and a text box on the bottom. During usability testing, there were no issues with the chat workflow so no changes were made.
+
+***
+<img width="751" height="1235" alt="Screenshot 2025-11-05 184822" src="https://github.com/user-attachments/assets/3475b7f1-656e-4bc3-b72c-7f1fcf3d80e3" />
+<img width="782" height="1474" alt="Screenshot 2025-11-05 184859" src="https://github.com/user-attachments/assets/29af0850-5bcf-4436-815d-c2d2be1f46ae" />
+<img width="795" height="1528" alt="Screenshot 2025-11-05 184909" src="https://github.com/user-attachments/assets/330699eb-40af-4409-a022-147519346d96" />
+
+# **Camera**
+Github links
+
+The header says "Camera" and has instructions to take a picture of a landmark to get more context on it. Below that is a preview of an image from the android camera. Beneath that is a custom capture button using an icon from Flaticon. When the user takes a picture, they are presented with a screen that shows the picture they just took and prompts them to either take a new picture (which takes them back to the original camera screen) or get context from the LLM. When the user gets context from the LLM it brings the user to another screen that has the "take new image" button at the top, displays the iamage they just took (but scaled down) and the text output from the LLM below it. There was an 100% success rate with the camera workflow so there were no changes made.
+
+***
+
+//image[s]
+# **Search Friends**
+Github links
+//Description 
+
+***
+
+//image[s]
+# **Friend Profile**
+Github links
+//Description 
+
+***
+
+<img width="448" height="832" alt="Screenshot 2025-11-05 190321" src="https://github.com/user-attachments/assets/b29e927c-cce9-456c-abee-92efa6443768" />
+
+# **User Profile**
+Github links
+At the top, there is a profile picture (generic, from the Figma material 3 design library) next to the logged in user's first name, last name, and username. Below this information is an edit profile button. Below the profile information, there is a list of the user's trips. During testing, every user was able to edit their profile and use the trip list to get to a specific list. Thus, we didn't make any changes. 
+
+***
+
+<img width="447" height="821" alt="Screenshot 2025-11-05 191031" src="https://github.com/user-attachments/assets/502853f5-bb07-4e60-bb95-c0ea4d054078" />
+
+# **Edit user profile**
+Github links
+The edit user profile page has text inputs for changing the first name, last name, username and a save changes at the bottom. Our test users were able to find this page and change their information so we did not make any changes. 
