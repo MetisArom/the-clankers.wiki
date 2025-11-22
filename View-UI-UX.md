@@ -89,14 +89,13 @@ When a user selects a specific trip, the top bar has a navigation, edit, and cha
 # **View Stop**
 
 
-<img width="665" height="1322" alt="image" src="https://github.com/user-attachments/assets/6c056b47-b9ec-4022-bb57-a139b0813396" />
+<img width="315" height="702" alt="image" src="https://github.com/user-attachments/assets/cc713b10-f706-45f7-b1f9-d2dff831bcc6" />
 
 
 [View stop page](https://github.com/MetisArom/the-clankers/blob/c26b258534b20f29c16acde2a1d6bccf4c4c2594/TripView/app/src/main/java/theclankers/tripview/ui/screens/StopScreen.kt)
 
 
-When a user selects a specific stop, they are taken to a screen that will be populated in the MVP. There is a button that says get direction which takes the user to google maps. Many of the test users could find this button so we did not make changes. 
-
+When a user selects a specific stop, they are taken to a screen that shows more information about that stop such as ratings, price range, hours, and address. There are two buttons: "See in Google Maps", which takes the user to the Google Maps entry for that stop and "Get Directions", which sends the user to the Google Maps direction page with the stop location preset. Many of our test users successfully found and understood the "Get Directions" button, so we did not make changes to it.
 ***
 
 <img width="650" height="1210" alt="Screenshot 2025-11-06 024456" src="https://github.com/user-attachments/assets/bae48d2c-1011-49f8-835a-c71db9886ef1" />
