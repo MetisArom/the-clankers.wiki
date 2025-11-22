@@ -14,11 +14,13 @@ The LLM is also used if the user wants to ask the LLM questions about their trip
 
 The LLM also performs landmark identification by taking an image given by the user as well as location information from their phones location sensor. The image of the landmark is saved locally to the user's device and the text returned by the LLM as well as a uuid referring to the stored image is stored in the database for retrieval later.
 
-## Authentication via Google Credential Manager/Sign-in
-Authentication is handled primarily using Google Sign-in which implements the OAuth protocol. The built-in Android credential manager gives us information about the user and an idToken from their Google account which is then passed to the backend to identify each user. This idToken can then be sent in front-end requests to the backend to associate data with the user in the database.
+## Stop information using Google Places (New) API
+Getting information about stops such as their rating, price range, hours, address, and Google Maps link is achieved by using the [Google Places (New) API](https://console.cloud.google.com/apis/library/places.googleapis.com). Whenever a stop object is created in the database by a network request, the backend request handling queries this API using the stop's latitude and longitude and receives information about that stop.
 
 ## Itinerary navigation using Google Maps SDK/OSRM API
 When a user views a trip and receives the list of stops for that trip from the LLM/backend, the frontend uses the Google Maps SDK to plot each stop as a point on the map to show to the user. In our skeletal product, the backend also returns a polyline containing straight lines between all stops on the route to be visualized on the map. In the MVP, the backend calls the [OSRM API](https://project-osrm.org/docs/v5.24.0/api/#) to get a polyline consisting of the driving route between all points. 
+
+## 
 
 ## Database
 The backend uses a [database](https://www.postgresql.org/) for storing user and trip information. The backend communicates with this database using the [psycopg2](https://pypi.org/project/psycopg2/) package for Python.
