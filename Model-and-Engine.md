@@ -17,8 +17,8 @@ The LLM also performs landmark identification by taking an image given by the us
 ## Authentication via Google Credential Manager/Sign-in
 Authentication is handled primarily using Google Sign-in which implements the OAuth protocol. The built-in Android credential manager gives us information about the user and an idToken from their Google account which is then passed to the backend to identify each user. This idToken can then be sent in front-end requests to the backend to associate data with the user in the database.
 
-## Itinerary plotting using Google Maps SDK/Routes API
-When a user creates an itinerary and receives a list of destinations from the LLM/backend, the frontend uses the Google Maps SDK to plot each destination as a point on the map to show to the user. In our skeletal product, the backend also returns a polyline containing straight lines between all destinations on the route to be visualized on the map. In the MVP, the backend calls the Google Routes API to get a polyline consisting of the driving route between all points, and will return that polyline instead of straight lines. An alternative for getting driving directions is [OSRM](https://project-osrm.org/docs/v5.24.0/api/#).
+## Itinerary navigation using Google Maps SDK/OSRM API
+When a user views a trip and receives the list of stops for that trip from the LLM/backend, the frontend uses the Google Maps SDK to plot each stop as a point on the map to show to the user. In our skeletal product, the backend also returns a polyline containing straight lines between all stops on the route to be visualized on the map. In the MVP, the backend calls the [OSRM API](https://project-osrm.org/docs/v5.24.0/api/#) to get a polyline consisting of the driving route between all points. 
 
 ## Database
 The backend uses a [database](https://www.postgresql.org/) for storing user and trip information. The backend communicates with this database using the [psycopg2](https://pypi.org/project/psycopg2/) package for Python.
