@@ -391,24 +391,6 @@ Request Parameters:
 | overview | URL | Determines level of detail of overview geometry |
 | continue_straight | URL | Option for making routes as direct as possible even if slower |
 
-## Google Maps Legacy Place Details API
-https://developers.google.com/maps/documentation/places/web-service/legacy/details
-This endpoint allows users to receive detailed information for the places along their itinerary including.
-
-Endpoint: GET /maps/api/place/details/output?parameters
-
-Request Parameters:
-| Key| Container | Description |
-|-----|-----|-----|
-| output | URL | The output type to receive, either JSON or XML |
-| place_id | URL | A text identifier to uniquely identify a place |
-| fields | URL | Comma separated list of types of place data info to return |
-| language | URL | The language to return place data info in |
-| region | URL | The region code specified as ccTLD |
-| reviews_no_translations | URL | Boolean to determine if review translations should be disabled or not |
-| reviews_sort | URL | The sorting method to use for displaying reviews |
-| sessiontoken | URL | A random string identifies the autocomplete session for billing |
-
 ## OSRM Routing API
 https://project-osrm.org/docs/v5.5.1/api/#route-service
 This endpoint allows us to receive a driving polyline between stops on a route. Polylines come in [Google encoded format](https://developers.google.com/maps/documentation/utilities/polylinealgorithm) and are then decoded into LatLng pairs in the frontend.
@@ -453,3 +435,78 @@ Example response:
 ```
 
 From this response, we take routes[0]["geometry"] and store in trip database object to later be sent to the frontend whenever changes are made to the stops on that trip. 
+
+## Google Places API Nearby Search (New)
+https://developers.google.com/maps/documentation/places/web-service/nearby-search
+This endpoint allows us to receive information about a stop such as ratings, hours, price range, address, and a link to that stops Google Maps entry. The endpoint takes a latitude and longitude and searches in a circle of radius 50 meters and returns information about the top result within that circle.
+
+Endpoint: GET https://places.googleapis.com/v1/places:searchNearby
+
+Headers:
+```
+{
+    "X-Goog-Api-Key": [MAPS_API_KEY as set in .env],
+    "X-Goog-FieldMask": "places.rating,places.priceRange,places.currentOpeningHours,places.shortFormattedAddress,places.googleMapsUri",
+    "Content-Type": "application/json; charset=UTF-8"
+}
+```
+
+Request Data:
+```
+{
+    "maxResultCount": 1,
+    "locationRestriction": {
+        "circle": {
+            "center": {
+                "latitude": [Stop latitude from DB],
+                "longitude": [Stop longitude from DB],
+            },
+            "radius": 50.0
+        }
+    }
+}
+```
+
+Example response:
+```
+"places": [
+      {
+        "currentOpeningHours": {
+          "nextOpenTime": "2025-11-24T14:00:00Z",
+          "openNow": false,
+          "periods": [
+            {}, // Not displayed for brevity
+            ...
+          ],
+          "weekdayDescriptions": [
+            "Monday: 9:00\u202fAM\u2009\u2013\u20094:00\u202fPM",
+            ...
+          ]
+        },
+        "priceRange": {
+          "endPrice": {
+            "currencyCode": "USD",
+            "units": "20"
+          },
+          "startPrice": {
+            "currencyCode": "USD",
+            "units": "10"
+          }
+        },
+        "googleMapsUri": "https://maps.google.com/?cid=15450195039452542620&g_mp=Cilnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaE5lYXJieRACGAQgAA",
+        "rating": 4.4,
+        "shortFormattedAddress": "2781 Packard St, Ann Arbor"
+      }
+    ]
+  }
+```
+
+From this response, we take the following data and adapt it/store in the following attributes on the stop database object:
+| JSON Response Key | Attribute in DB |
+|-----|-----|
+| `["places"][0]["rating"]` | rating|
+| `["places"][0]["priceRange"]["startPrice"]["units"]` | priceRange |
+| `["places"][0]["priceRange"]["endPrice"]["units"]` | priceRange |
+| `["places"][0]["shortFormattedAddress"]` | address|
+| All items of `["places"][0]["currentOpeningHours"]["weekdayDescriptions"]` | hours |
+| `["places"][0]["googleMapsUri"]`| googleMapsUri |
