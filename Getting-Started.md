@@ -52,6 +52,7 @@ Clone the repository using a method of your choice. From the CLI, you can run `g
 - Find the file `.env.example` and make a copy.
 - Rename your copy to `.env`
 - Enter `.env` copy and change `DB_PASSWORD=password` to `DB_PASSWORD=[the password for postgres on your machine]`
+- Change `MAPS_API_KEY=Your_MAPS_API_KEY` to `MAPS_API_KEY=[Your Maps API Key]`. This key **must** have Places API (New) and the Maps SDK for Android APIs enabled.
 - You must also change `GEMINI_API_KEY=Your_GEMINI_API_KEY` to `GEMINI_API_KEY=[Your GEMINI API KEY]` to use AI features.
 
 ## Setup Python venv
@@ -95,7 +96,7 @@ Below is a list of all 3rd-party tools, libraries, SDKs, and/or APIs our project
 
 * Google Maps / Navigation SDK: for interactive maps and trip destination information 
 > * https://developers.google.com/maps/documentation
-> * Google Maps Legacy Place API: https://developers.google.com/maps/documentation/places/web-service/overview
+> * Google Maps Places API (New): https://console.cloud.google.com/apis/library/places.googleapis.com
 * * LLM API: Gemini (for handling prompts from user input (text, image, location data), image recognition, and generating responses)
 > * https://ai.google.dev/api
 * Google OAuth Provider: For authentication and user identification via email
