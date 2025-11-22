@@ -438,7 +438,7 @@ From this response, we take routes[0]["geometry"] and store in trip database obj
 
 ## Google Places API Nearby Search (New)
 https://developers.google.com/maps/documentation/places/web-service/nearby-search
-This endpoint allows us to receive information about a stop such as ratings, hours, price range, address, and a link to that stops Google Maps entry. The endpoint takes a latitude and longitude and searches in a circle of radius 50 meters and returns information about the top result within that circle.
+This endpoint allows us to receive information about a stop such as ratings, hours, price range, address, and a link to that stops Google Maps entry. The endpoint takes a latitude and longitude and searches in a circle of radius 50 meters and returns information about the top result within that circle. This endpoint is called whenever a stop is newly created, either in trip creation or later on.
 
 Endpoint: GET https://places.googleapis.com/v1/places:searchNearby
 
