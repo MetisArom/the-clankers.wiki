@@ -2,7 +2,8 @@
 <img width="683" height="500" alt="The Clankers - TripView Story Map (1)" src="https://github.com/user-attachments/assets/30a6e183-e993-4dd5-8d9d-38bc59f85284" />
 
 # Engine Architecture
-<img width="696" height="331" alt="The Clankers Engine Architecture drawio" src="https://github.com/user-attachments/assets/cfb3243f-ea17-43bf-9234-eb17ecd1081b" />
+<img width="880" height="352" alt="The Clankers Engine Architecture" src="https://github.com/user-attachments/assets/ab268e74-1e91-4e3e-82e6-06b4d202c481" />
+
 
 ## User Frontend & Backend Request Handling
 The user frontend is representative of the Android app itself. Our frontend communicates with other parts of the architecture such as the database and LLM by going through the Backend, which handles requests from the frontend and performs all business logic and interactions with other backend services before sending responses back to the frontend.
