@@ -92,7 +92,7 @@ To test all is working, run `curl http://localhost:5000/`. On Windows, visit in 
 Your copy of the frontend will likely take a minute to do a gradle sync when you first open it. Once that is done, you should see a green run button in the top bar. Click this and the frontend will build and run on an emulated device. You may need to create and select a device within the Device Manager.
 
 ### Adding another Maps API Key
-Earlier, when setting up the backend, you would have created a Maps API Key for the backend to use. This same type of key is also used on the frontend for displaying maps in the navigation feature. To set this up on the frontend, create a copy of the key you made earlier, disable all other APIs besides the Maps SDK for Android, and restrict this key to Android apps using your personal SHA1 Debug certificate fingerprint and package name "theclankers.tripview".
+Earlier, when setting up the backend, you would have created a Maps API Key for the backend to use. This same type of key is also used on the frontend for displaying maps in the navigation feature. To set this up on the frontend, create a copy of the key you made earlier, disable all other APIs besides the Maps SDK for Android, and restrict this key to Android apps using your personal SHA1 Debug certificate fingerprint and package name "theclankers.tripview". **Restricting this key is imperative as it will be exposed to users of the app.**
 
 Once you have the key set up, go into AndroidManifest.xml and replace "AIzaSyCtZrjkDgUY3trothFO7Q_DExylAoRrw_M" with your key in the "com.google.android.geo.API_KEY" metadata tag at the bottom of the file.
 
