@@ -177,6 +177,18 @@ user_id | JSON | The user ID of the person whose request is being declined
 Response:
 Returns confirmation message that the request was declined.
 
+## Revoke Friend Request
+Revoke a sent friend request
+
+**Endpoint**: 'POST /revoke_friend_request/<user_id>'
+
+**Authorization**: JWT Token Required
+
+**Response**: 
+```json
+{"error": "No pending friend request found"}
+```
+
 ## Search for Users, for Add Friends feature
 Performs a live/debounced username search to find other users by username. Used in the “Add Friends” page for type-ahead user search.
 
