@@ -115,7 +115,7 @@ Retrieves a list of user IDs for all confirmed friends of the specified user.
 ### Get Requests
 Fetch all incoming friend requests for specified user
 
-**Endpoint**: 'GET /get_invites/<user_id>'
+**Endpoint**: `GET /get_invites/<user_id>`
 
 **Response**: Array of user ID strings
 
@@ -126,7 +126,7 @@ Fetch all incoming friend requests for specified user
 
 ### Get Users' Relationship
 
-**Endpoint**: 'GET /get_relationship/<user_id1>/<user_id2>'
+**Endpoint**: `GET /get_relationship/<user_id1>/<user_id2>`
 
 **Response**: JSON of status dict between users
 
@@ -138,7 +138,7 @@ Fetch all incoming friend requests for specified user
 ### Send Friend Request
 Allows the authenticated user to send a friend request to another user.
 
-Endpoint: 'POST /send_friend_request/<user_id>'
+Endpoint: `POST /send_friend_request/<user_id>`
 
 Authorization: Requires JWT token
 
