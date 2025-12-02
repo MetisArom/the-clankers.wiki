@@ -112,11 +112,33 @@ Retrieves a list of user IDs for all confirmed friends of the specified user.
 ```json
 ["user123", "user456", "user789"]
 ```
+### Get Requests
+Fetch all incoming friend requests for specified user
+
+**Endpoint**: 'GET /get_invites/<user_id>'
+
+**Response**: Array of user ID strings
+
+**Example Response**:
+```json
+["user123", "user456", "user789"]
+```
+
+### Get Users' Relationship
+
+**Endpoint**: 'GET /get_relationship/<user_id1>/<user_id2>'
+
+**Response**: JSON of status dict between users
+
+**Example Response**:
+```json
+{"status": "friends"}
+```
 
 ### Send Friend Request
 Allows the authenticated user to send a friend request to another user.
 
-Endpoint: POST /friends/request
+Endpoint: 'POST /send_friend_request/<user_id>'
 
 Authorization: Requires JWT token
 
