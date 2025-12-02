@@ -188,11 +188,22 @@ Revoke a sent friend request
 ```json
 {"error": "No pending friend request found"}
 ```
+## Remove Friend
+Remove an existing friend from friends list
+
+**Endpoint**: 'POST /remove_friend/<user_id>'
+
+**Authorization**: JWT Token Required
+
+**Response**:  
+```json
+{"message": "Friend removed successfully"}
+```
 
 ## Search for Users, for Add Friends feature
 Performs a live/debounced username search to find other users by username. Used in the “Add Friends” page for type-ahead user search.
 
-Endpoint: GET /friends/search
+Endpoint: 'GET /search_friends'
 
 Authorization: Requires JWT token
 
