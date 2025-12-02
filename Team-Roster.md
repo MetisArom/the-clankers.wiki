@@ -8,3 +8,13 @@
 - Austin Ngan
 - Jade Redmond
 - Musabbiha Zaheer
+
+The team members for the TripView app are as follows: Manush Gopal, Hanif Jilani, Ryan Kirby, Ethan McIntyre, Gabriel Mora, Austin Ngan, Jade Redmond, and Musabbiha Zaheer. This roster brings together a diverse set of experiences in Kotlin, Python, and other technologies used in the tech stack of the app. 
+
+Each team member's contributions are outlined in the below paragraphs. 
+
+Manush contributed to the Python backend and documentation of the project's Wiki. Collaborated with fellow backend engineer Hanif on Flask API routes.
+
+Hanif extensively worked on the Flask backend of TripView. This also includes Flask API routes. 
+
+
