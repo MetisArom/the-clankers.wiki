@@ -14,13 +14,13 @@ These resources were licensed under the [Creative Commons Attribution 4.0 Intern
 <img width="375" height="111" alt="Screenshot 2025-11-05 174744" src="https://github.com/user-attachments/assets/59c795ac-fb69-4564-b1f6-456de977f465" />
 
 # **Navigation bar**
-[Navigation bar file](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/navigation/BottomNavBar.kt) 
+[Navigation bar file](https://github.com/MetisArom/the-clankers/blob/main/TripView/app/src/main/java/theclankers/tripview/ui/navigation/BottomNavBar.kt) 
 
 
-[Navigation definitions](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/navigation/NavDefinitions.kt#L22C1-L198C2)
+[Navigation definitions](https://github.com/MetisArom/the-clankers/blob/309b57dc435de844e91166918eeedaac870f6f44/TripView/app/src/main/java/theclankers/tripview/ui/navigation/NavDefinitions.kt#L25C1-L209C10)
 
 
-[Navigation Operations](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/navigation/NavDefinitions.kt#L200C1-L229C2)
+[Navigation Operations](https://github.com/MetisArom/the-clankers/blob/309b57dc435de844e91166918eeedaac870f6f44/TripView/app/src/main/java/theclankers/tripview/ui/navigation/NavDefinitions.kt#L247C1-L297C2)
 
 
 The navigation bar displays a home icon which takes the user to the home page, a camera icon which takes the user to the camera screen, a magnifying glass icon which takes the user to the friends screen, and a person icon which takes the user to the profile screen. The icon corresponding to the selected screen is highlighted. During usability testing, all of the tested users used the navigation bar to get to and from different screens, there were no changes made. 
@@ -32,10 +32,10 @@ The navigation bar displays a home icon which takes the user to the home page, a
 <img width="820" height="1016" alt="image" src="https://github.com/user-attachments/assets/a555fab8-f4b0-41c6-97a0-37f5f37f5ab6" />
 
 # **Home Page/ Trip Screen**
-[Trips/Home Screen](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/screens/Trips.kt)
+[Trips/Home Screen](https://github.com/MetisArom/the-clankers/blob/main/TripView/app/src/main/java/theclankers/tripview/ui/screens/Trips.kt#L22C1-L70C1)
 
 
-[Create trip button](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/CreateTripButton.kt)
+[Create trip button](https://github.com/MetisArom/the-clankers/blob/309b57dc435de844e91166918eeedaac870f6f44/TripView/app/src/main/java/theclankers/tripview/ui/components/CreateTripButton.kt#L28C1-L61C2
 
 
 [List component](https://github.com/MetisArom/the-clankers/blob/bdf2fee334b64d7d3d9b4a9e61d72f97a46fd78e/TripView/app/src/main/java/theclankers/tripview/ui/components/ListComponent.kt)
