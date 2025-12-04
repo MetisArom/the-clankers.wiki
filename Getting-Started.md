@@ -10,6 +10,7 @@ On Windows: https://www.postgresql.org/download/windows/
 - Use any superuser password you want
 - Use port 5432
 - Use default locale
+
 We will create the database later.
 
 On Mac:
