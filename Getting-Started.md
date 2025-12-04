@@ -34,7 +34,7 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 - Go to https://www.python.org/downloads/
 - Click into the latest release
 - Download the Windows installer (64-bit)
-- Install using downloaded installer
+- Install using downloaded installer. Use all defaults.
 
 <!--## Acessing Postgres and Creating the Database
 ### Acessing the Postgres Shell on Windows
