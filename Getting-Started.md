@@ -48,12 +48,27 @@ These instructions were written with Python [3.13](https://www.python.org/downlo
 
 Clone the repository using a method of your choice. From the CLI, you can run `git clone git@github.com:MetisArom/the-clankers.git` or `git clone https://github.com/MetisArom/the-clankers.git`. By default, the repository will clone into a new folder titled `the-clankers`.
 
+## Get API keys
+To run an instance of TripView, you will need two API keys, both from Google.
+
+The first key you'll need is a Google Maps API Key. To obtain one, follow these steps:
+- Go to https://console.cloud.google.com/google/maps-apis/ and finish account setup. 
+    - Google will ask for payment information. As long as you do not exceed the 10k request limit monthly for the Places API, you will not invoke any costs. If you are worried about costs and want to be 100% sure you are not charged, don't enable "Places API (New)" for your key when later instructed to do so. This ensures you are using only free APIs as of December 2025. The only feature this impacts within TripView app is stop information, which will not work without the Places API.
+- Create a project on Google Cloud. Instructions by Google on how to do this are here: https://developers.google.com/workspace/guides/create-project
+- Once you've created a project and have it selected, go into "APIs & Services" and hit "Enable APIs and services". Enable the Maps SDK for Android, and Places API (New).
+- Once those APIs are enabled, go into the "Credentials" sub menu of "APIs & Services" and create an API key. You should restrict this key to the Maps SDK for Android and Places API (New) APIs.
+    - You can also restrict this key to the IP address of your server here if desired.
+
+The second key you'll need is a Gemini API Key. Instructions for getting a Gemini key are here: https://ai.google.dev/gemini-api/docs/api-key. It does not matter whether you use the default project to obtain your key or not.
+
+Write down both of these keys in some form of temporary scratchpad, like Notepad for Windows. You will need them in the following section.
+
 ## Setup backend .env file
 - Open the `the-clankers/backend` directory.
 - Find the file `.env.example` and make a copy.
 - Rename your copy to `.env`
 - Enter `.env` copy and change `DB_PASSWORD=password` to `DB_PASSWORD=[the password for postgres on your machine]`
-- Change `MAPS_API_KEY=Your_MAPS_API_KEY` to `MAPS_API_KEY=[Your Maps API Key]`. This key **must** have Places API (New) and the Maps SDK for Android APIs enabled.
+- Change `MAPS_API_KEY=Your_MAPS_API_KEY` to `MAPS_API_KEY=[Your Maps API Key]`. This key **must** have Places API (New) and the Maps SDK for Android APIs enabled (unless you've opted not to enable Places API, as discussed in the previous section).
 - You must also change `GEMINI_API_KEY=Your_GEMINI_API_KEY` to `GEMINI_API_KEY=[Your GEMINI API KEY]` to use AI features.
 
 ## Setup Python venv
