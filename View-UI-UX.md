@@ -80,7 +80,19 @@ The create trip workflow starts with a form that allows users to input text. The
 [View trip page](https://github.com/MetisArom/the-clankers/blob/main/TripView/app/src/main/java/theclankers/tripview/ui/screens/ItineraryScreen.kt#L35C1-L106C1) 
 
 
-When a user selects a specific trip, the top bar has a navigation, edit, and chat button. Beneath this, there is a list of stops on the selected trip. Next to each stop is a checkbox that says "completed." Originally, there was no text next to the checkbox which confused 62% of users who were not able to mark a stop as complete. There is an archive trip button at the bottom. We decided to rename this button to "archived trip" from "mark trip as completed" as it confused 25% users who thought it was a save button. 
+The screen below shows how when a user selects a specific trip, the top bar has a navigation, Edit, and chat button. Beneath this, there is a list of stops on the selected trip. Next to each stop is a checkbox that says "completed." Originally, there was no text next to the checkbox which confused 62% of users who were not able to mark a stop as complete. There is an archive trip button at the bottom. We decided to rename this button to "archived trip" from "mark trip as completed" as it confused 25% users who thought it was a save button. 
+
+<img width="291" height="623" alt="image" src="https://github.com/user-attachments/assets/eb1e81cc-c837-47e8-87ed-b79fdc5065ae" />
+
+**Edit Trip**
+The screens below demonstrates what happens when the user hits the Edit button. When the Edit button is clicked, users can remove stops by clicking icon (indicated with minus enclosed in circle) reorder stops by dragging (indicated by symbol with two lines). The screen on the right demonstrates the edit screens with a stop deleted. This screen also has an Add Stop button and a Manage Friends button, which will lead them to the appropriate screens. Once users are satisfied with the stops and friends on their trip, they can hit the Save button. 
+
+<img width="466" height="481" alt="image" src="https://github.com/user-attachments/assets/a0a5f7b0-19f5-4fe9-824f-8d2fbc40b098" />
+
+**Add Stop** 
+
+**Manage Friends**
+
 
 ***
 
