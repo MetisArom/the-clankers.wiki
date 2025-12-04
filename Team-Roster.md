@@ -9,7 +9,7 @@ Manush contributed to the Python backend and documentation of the project's Wiki
 
 Hanif extensively worked on the Flask backend of TripView. This also includes Flask API routes. 
 
-Musabbiha contributed to the app's frontend and UI, building components and screens as defined in the Figma.
+Musabbiha contributed to the app's frontend and UI, building components and screens as defined in the Figma. She also contributed to documentation and kept the UI/UX wiki updated. 
 
 Jade contributed to the app's frontend, UI and documentation. She built components and screens using Figma references as well as kept the Trello board and UI/UX wiki updated. 
 
