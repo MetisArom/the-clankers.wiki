@@ -84,14 +84,21 @@ The screen below shows how when a user selects a specific trip, the top bar has 
 
 <img width="291" height="623" alt="image" src="https://github.com/user-attachments/assets/eb1e81cc-c837-47e8-87ed-b79fdc5065ae" />
 
-**Edit Trip**
+**Edit Trip: **
 The screens below demonstrates what happens when the user hits the Edit button. When the Edit button is clicked, users can remove stops by clicking icon (indicated with minus enclosed in circle) reorder stops by dragging (indicated by symbol with two lines). The screen on the right demonstrates the edit screens with a stop deleted. This screen also has an Add Stop button and a Manage Friends button, which will lead them to the appropriate screens. Once users are satisfied with the stops and friends on their trip, they can hit the Save button. 
 
 <img width="466" height="481" alt="image" src="https://github.com/user-attachments/assets/a0a5f7b0-19f5-4fe9-824f-8d2fbc40b098" />
 
-**Add Stop** 
+**Add Stop:** 
+The screen is what the user would see when the Add Stop button is clicked. 
+
+<img width="246" height="492" alt="image" src="https://github.com/user-attachments/assets/d752a3e7-d940-429b-ba58-d77b40c1cbd0" />
 
 **Manage Friends**
+This screen shows what the user sees after selecting Manage Friends. The trip owner can add or remove participants from the trip. The top section displays users who are already part of the trip, and tapping the ‘X’ icon removes them. In the bottom section, the trip owner can search for additional users by username and add them to the trip by selecting the checkmark icon.
+ 
+<img width="243" height="481" alt="image" src="https://github.com/user-attachments/assets/1ab6a8a4-0d09-4ac8-a218-fb7857b0b333" />
+
 
 
 ***
